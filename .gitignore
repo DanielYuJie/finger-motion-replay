@@ -56,3 +56,5 @@ docs/thesis/.preview/
 docs/softwarex/.preview/
 docs/softwarex/source-snapshot/
 docs/softwarex/__pycache__/
+~$*
+conflict-backup/
