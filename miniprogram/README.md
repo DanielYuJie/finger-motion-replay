@@ -73,6 +73,25 @@ payload 与网页端 `app.js` 完全一致（`source: 'miniprogram-visionkit'`�
 > 正式发布时上述绕法失效（合法域名强制 HTTPS），仍需把中继部署到公网服务器，
 > 小程序 POST `https://your.domain/update` —— 需要域名和服务器，留待后续。
 
+### BLE 直连小楚君机械手（已实现，待真机验证）
+
+不经过电脑中继，小程序直接连机械手：
+
+1. 点「连接」，扫描广播名 `xiaochu` 的设备并建立 GATT 连接；
+2. 连上后打开「视觉驱动机械手」，VisionKit 的 `flex(0-100)` 按标定表换算成角度，
+   以 ASCII `servo_i=angle` 写入（绕开固件归一化 bug）；
+3. 手离开画面或关闭采集时，五指回伸直位，不会僵在最后姿态。
+
+| 项 | 值 |
+|---|---|
+| 设备名 | `xiaochu` |
+| Service | `89d60870-9908-4472-8f8c-e5b3e6573cd1` |
+| 写特征 | `39dea685-a63e-44b2-8819-9a202581f8fe` |
+
+- 10 Hz 节流 + 串行写入 + 角度变化去重；单帧 ≤ 20 字节，**不改固件即可用**；
+- iOS 首次连接会弹系统蓝牙授权；Android 扫描 BLE 通常需要系统定位权限开启；
+- 与「局域网桥接」可同时开，互不冲突。
+
 ---
 
 ## 文件与验证状态
@@ -82,6 +101,7 @@ payload 与网页端 `app.js` 完全一致（`source: 'miniprogram-visionkit'`�
 | 文件 | 内容 | 验证状态 |
 |---|---|---|
 | [`core/hand.js`](core/hand.js) | 21 点定义、关节角解算、坐标归一化 | ✅ **Node 量化验证** |
+| [`core/ble-hand.js`](core/ble-hand.js) | BLE 直连机械手：扫描/连接/串行写入/节流/回位 | ⚠️ 模拟 wx API 单测通过，待真机 |
 | [`core/stability.js`](core/stability.js) | One-Euro、显示滞回、出现/离开判定 | ✅ **Node 量化验证** |
 | [`app.json`](app.json) / [`app.js`](app.js) / [`app.wxss`](app.wxss) | 全局配置、基础库检查、设计令牌 | ⚠️ 仅语法 / JSON 校验 |
 | [`pages/capture/`](pages/capture/) | 页面：VKSession + WebGL 画面/骨架 + 仪表 UI | ✅ **iPhone 真机验证通过** |
@@ -252,3 +272,92 @@ iPhone 性能预期：VisionKit 为系统能力、推理开销低，帧率主要
 界面沿用了网页端的设计令牌（`app.wxss` 里那套 CSS 变量直接搬自
 [`../tokens.css`](../tokens.css)）：同一个深色「应用」主题、同一组品牌铜色与功能蓝、
 同样的刻度条与环形表语言（环表改用 canvas 画弧，不依赖 CSS 渐变）。
+
+## 上位机页面（pages/pad）
+
+对应网页版 `hand-pad.html` 与作者 `XiaochuHand.exe` 的功能，用于不依赖摄像头的手动控制与现场标定。
+
+入口：采集主端的「上位机（手动控制 / 标定）」按钮 → `wx.navigateTo('/pages/pad/index')`。
+
+功能：
+
+- 连接 / 断开 `xiaochu`
+- 11 个手势预设（与作者 `PRESET_ANGLES` 完全一致）
+- 五指滑杆 0–100，右侧实时显示换算角度
+- 自定义指令 `servo_<通道>=<角度>`
+- 标定：每指「伸直 / 握拳」角度输入 + 试发 + 应用 / 恢复默认（写入 `wx.setStorageSync('bleHandCal_v2')`）
+- 日志（最近 10 条）
+
+标定与视觉驱动共用同一份 `FINGERS`（`core/ble-hand.js`），改完立刻对采集页生效。
+
+## 手部识别优化（2026-11）
+
+识别链路仍是 VisionKit `VKSession`（`track.hand.mode=1`，2D 21 点），但解算层做了三处改造，
+针对的是「五指张开、机械手某几根还弯着」这类残差问题。
+
+### 1) 3D 关键点（可选增强，微信 ≥8.1.0）
+
+`session.start` 成功后调 `session.update3DMode({ open3d: true })`，失败静默退回 2D（老机型不受影响）。
+开启后若该版 SDK 直接返回 21 点 `points3d`，`pages/capture/index.js` 的 `mergeDepth()` 会把 z 合进 2D 点，
+`core/hand.js` 的角度公式自动走 3D 分支。
+
+依据：[微信官方 · 人手检测](https://developers.weixin.qq.com/miniprogram/dev/framework/open-ability/visionkit/hand.html)
+（摄像头实时模式在 `updateAnchors` 内调 `update3DMode`，输出 `points3d` / `camExtArray` / `camIntArray`）。
+
+> 官方 3D 点采用 MANO-16 点定义，与 2D 的 21 点编号体系不同，**不做强行套映射**；
+> 只有当 SDK 直接给出 21 点 3D 时才启用，否则保持 2D，避免映射错导致角度整体错位。
+
+### 2) 双度量融合（角度 + 路径曲率比）
+
+`core/hand.js` 的 `computeFingerAngles()` 现在输出 `flex = 0.6 × 关节角法 + 0.4 × curl 比值`：
+
+- 关节角法：三点夹角 → 屈曲角，看的是单个关节的局部弯曲；
+- curl 比值：`直线(根→尖) / 折线(根→P1→P2→尖)`，看的是整根手指的形态，与手离镜头远近无关。
+
+拇指的 CMC 关节权重降到 0.35（该关节几乎不能屈，且腕→CMC 距离短、噪声大）。
+
+### 3) 软死区 + 5% 量化
+
+`sharpenFlex()`：`flex ≤ 8` 归一为 0，`≥ 92` 归一为 100，中间线性拉伸，再按 5% 步进取整。
+效果是「张开就真的输出 0」，同时舵机不会在阈值附近持续微动。UI 读数与推给机械手的是同一份值。
+
+### 4) 置信度门槛
+
+`anchor.confidence < 0.4` 的帧按「没识别到手」处理，交给 `PresenceGate` 走宽限期，
+不让劣质点被解成角度直接推给舵机。
+
+### 验证
+
+`miniprogram/test/` 之外本轮用合成数据跑了一遍（脚本见 `docs/手部识别优化.md`）：
+
+| 场景 | 结果 |
+|---|---|
+| 五指完全伸直 | 死区后 五指全 0 |
+| 食指弯曲 90° | 45 |
+| 手指朝镜头弯（2D 投影几乎不变） | 2D 判 21 → 3D 判 43 |
+
+> 网页端 `app.js` 里的 `computeFingerAngles()` 是**独立实现**，本轮未同步改动。
+> 如需两端一致，把 `miniprogram/core/hand.js` 的算法搬过去即可。
+
+## PC 推理模式（pages/remote）
+
+小程序自带的 VisionKit 在手背朝镜头、手指被手背遮挡时识别很弱，而小楚君上位机用的 MediaPipe
+`hand_landmarker.task` 在同一场景下稳得多。模型塞不进小程序，于是做成「抓帧上传 → PC 推理 → 回传角度」。
+
+入口：采集页「PC 推理模式（手背 / 遮挡更稳）」→ `wx.navigateTo('/pages/remote/index')`。
+
+链路：
+
+```
+<camera frame-size="small">  →  onCameraFrame（RGBA）
+   →  wx.arrayBufferToBase64
+   →  POST http://<PC-IP>:8767/infer
+   →  {flex:{...}}  →  BLE 直连机械手
+```
+
+- 5 Hz 上传（200 ms 一帧），上一帧未返回就丢帧，不排队
+- 打开页面不会占用 VKSession；从采集页进入时会先 `stopSession()`
+- 停止抓帧 / 离开页面自动把机械手写回伸直位
+- 手机与 PC 必须同一 Wi-Fi；开发者工具需勾「不校验合法域名」
+
+PC 端服务与实测数据见 [`../pc-server/README.md`](../pc-server/README.md)。

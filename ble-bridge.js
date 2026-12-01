@@ -1,7 +1,7 @@
 // 小楚君机械手 · Web Bluetooth 适配层
 // 职责：把视觉端的 flex(0-100) 换算成 servo_i=角度，写入 xiaochu 的 BLE 写特征。
 // 只依赖浏览器 Web Bluetooth，不改固件。
-// 固件契约见 D:\Personal Portfolio Area\小楚君机械手开源\主控代码\sketch_26_7_4\sketch_26_7_4.ino
+// 固件契约见 docs/小楚君机械手-BLE打通.md
 
 (function () {
   "use strict";
@@ -10,24 +10,66 @@
   const SERVICE_UUID = "89d60870-9908-4472-8f8c-e5b3e6573cd1";
   const WRITE_UUID = "39dea685-a63e-44b2-8819-9a202581f8fe";
 
-  // 与固件 setup() 的标定表一致：open=伸直位置，closed=握拳位置
-  // 走 servo_i=angle 直发，绕开固件归一化层的 direction bug
+  // 实测修正版：中指、小指与作者的装配方向相反，伸直/握拳对调
+  // （作者固件 setup() 里是 middle 180/0、pinky 180/35，那套只适用于作者的装配）
   const FINGERS = [
     { name: "thumb",  label: "拇指",   ch: 0, open: 30,  closed: 180 },
     { name: "index",  label: "食指",   ch: 1, open: 10,  closed: 180 },
-    { name: "middle", label: "中指",   ch: 2, open: 180, closed: 0   },
+    { name: "middle", label: "中指",   ch: 2, open: 0,   closed: 180 },
     { name: "ring",   label: "无名指", ch: 3, open: 0,   closed: 180 },
-    { name: "pinky",  label: "小指",   ch: 4, open: 180, closed: 35  },
+    { name: "pinky",  label: "小指",   ch: 4, open: 35,  closed: 180 },
   ];
 
   const SEND_INTERVAL_MS = 100; // 10 Hz，避开 30 Hz 视觉帧写入压力
   const CHANGE_EPS = 1;         // 角度变化 <= 1° 不重复写
+  const CAL_KEY = "bleHandCal_v2"; // v2：中指/小指方向修正，旧版标定不再沿用
+
+  // 复刻作者上位机 XiaochuHand.exe 的 PRESET_ANGLES（反编译自 main.pyc）
+  // 每指 0-100：0=伸直，100=握拳；顺序 = 拇指/食指/中指/无名指/小指
+  // 作者公式：angle = round(v * 1.8)，五指同一映射，无每指特判
+  const PRESET_FLEX = {
+    five:    [0,   0,   0,   0,   0  ],
+    four:    [100, 0,   0,   0,   0  ],
+    three:   [100, 0,   0,   0,   100],
+    two:     [100, 0,   0,   100, 100],
+    one:     [100, 0,   100, 100, 100],
+    ok:      [0,   100, 100, 100, 100],
+    rock:    [100, 0,   100, 100, 0  ],
+    love:    [0,   0,   100, 100, 0  ],
+    fist:    [100, 100, 100, 100, 100],
+    scratch: [0,   100, 0,   0,   0  ],
+    come:    [0,   0,   100, 0,   0  ],
+  };
+  const PRESET_NAMES = ["five", "four", "three", "two", "one", "ok", "rock", "love", "fist", "scratch", "come"];
+
+  function clampAngle(v) {
+    return Math.max(0, Math.min(180, Math.round(Number(v) || 0)));
+  }
+
+  // 标定可覆盖：舵机装配方向不同，逐指 open/closed 需要现场重标
+  (function loadCalibration() {
+    try {
+      if (typeof localStorage === "undefined") return;
+      const raw = localStorage.getItem(CAL_KEY);
+      if (!raw) return;
+      const cal = JSON.parse(raw);
+      for (const f of FINGERS) {
+        const c = cal[f.name];
+        if (!c) continue;
+        if (c.open !== undefined) f.open = clampAngle(c.open);
+        if (c.closed !== undefined) f.closed = clampAngle(c.closed);
+      }
+    } catch (err) {
+      console.warn("[ble] load calibration failed", err);
+    }
+  })();
 
   let device = null;
   let server = null;
   let characteristic = null;
   let enabled = false;
   let statusCb = null;
+  let deviceNameFilter = DEVICE_NAME;
 
   let latest = null;
   let hasPending = false;
@@ -73,13 +115,13 @@
       throw new Error("浏览器不支持 Web Bluetooth，请用桌面版 Chrome / Edge 并通过 localhost 打开");
     }
     if (characteristic && device && device.gatt && device.gatt.connected) {
-      setStatus("已连接 " + (device.name || DEVICE_NAME), "ok");
+      setStatus("已连接 " + (device.name || deviceNameFilter), "ok");
       return true;
     }
 
     setStatus("搜索设备…", "wait");
     device = await navigator.bluetooth.requestDevice({
-      filters: [{ namePrefix: DEVICE_NAME }],
+      filters: [{ namePrefix: deviceNameFilter }],
       optionalServices: [SERVICE_UUID],
     });
     device.addEventListener("gattserverdisconnected", onDisconnected);
@@ -91,7 +133,7 @@
 
     lastWritten = {};
     stats = { frames: 0, writes: 0, errors: 0 };
-    setStatus("已连接 " + (device.name || DEVICE_NAME), "ok");
+    setStatus("已连接 " + (device.name || deviceNameFilter), "ok");
     return true;
   }
 
@@ -160,20 +202,65 @@
     }
   }
 
+  function sendPreset(name) {
+    const vals = PRESET_FLEX[name];
+    if (!vals) return false;
+    const frame = {};
+    for (let i = 0; i < FINGERS.length; i += 1) {
+      frame[FINGERS[i].name] = { flex: vals[i] };
+    }
+    send(frame);
+    return true;
+  }
+
   window.BleHand = {
     connect: connect,
     disconnect: disconnect,
     send: send,
     sendRaw: writeText,
+    sendPreset: sendPreset,
+    PRESET_FLEX: PRESET_FLEX,
+    PRESET_NAMES: PRESET_NAMES,
     setEnabled: function (v) { enabled = !!v; },
     isEnabled: function () { return enabled; },
     isConnected: function () { return !!characteristic; },
     onStatus: function (cb) { statusCb = cb; },
     flexToAngle: flexToAngle,
     FINGERS: FINGERS,
+    setDeviceName: function (name) {
+      const v = String(name || "").trim();
+      deviceNameFilter = v || DEVICE_NAME;
+    },
+    getDeviceName: function () { return deviceNameFilter; },
     getStats: function () { return Object.assign({}, stats); },
     supports: function () { return !!navigator.bluetooth; },
+    setCalibration: function (cal, persist) {
+      if (!cal) return;
+      for (const f of FINGERS) {
+        const c = cal[f.name];
+        if (!c) continue;
+        if (c.open !== undefined) f.open = clampAngle(c.open);
+        if (c.closed !== undefined) f.closed = clampAngle(c.closed);
+      }
+      lastWritten = {};
+      if (persist !== false) {
+        try {
+          localStorage.setItem(CAL_KEY, JSON.stringify(getCalibration()));
+        } catch (err) { /* 忽略 */ }
+      }
+    },
+    getCalibration: getCalibration,
+    resetCalibration: function () {
+      try { localStorage.removeItem(CAL_KEY); } catch (err) { /* 忽略 */ }
+      location.reload();
+    },
   };
+
+  function getCalibration() {
+    const out = {};
+    for (const f of FINGERS) out[f.name] = { open: f.open, closed: f.closed };
+    return out;
+  }
 
   console.log("[ble] BleHand ready, supports =", !!navigator.bluetooth);
 })();
