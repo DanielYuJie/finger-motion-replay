@@ -1,0 +1,2300 @@
+{
+  "summary": {
+    "total_references": 4,
+    "authenticity_verified": 4,
+    "quality_credentialed": 2,
+    "needs_reverification": 2,
+    "core_literature_ready": 2,
+    "ready_for_synthesis": "yes"
+  },
+  "results": [
+    {
+      "id": "mediapipe-hands-2020",
+      "input": {
+        "title": "MediaPipe Hands: On-device Real-time Hand Tracking",
+        "first_author": "Zhang",
+        "doi": "10.48550/arxiv.2006.10214",
+        "url": "https://arxiv.org/abs/2006.10214",
+        "container_title": "CVPR Workshop on Computer Vision for Augmented and Virtual Reality",
+        "year": 2020,
+        "source_type": "conference_paper"
+      },
+      "authenticity": {
+        "status": "verified",
+        "checks": [
+          {
+            "name": "title_match",
+            "status": "passed",
+            "score": 1.0,
+            "matched_title": "MediaPipe Hands: On-device Real-time Hand Tracking"
+          },
+          {
+            "name": "first_author_match",
+            "status": "passed",
+            "expected": "Zhang",
+            "matched": "Fan Zhang"
+          },
+          {
+            "name": "year_match",
+            "status": "passed",
+            "expected": 2020,
+            "matched": 2020
+          },
+          {
+            "name": "doi_reverse_lookup",
+            "status": "passed",
+            "expected": "10.48550/arxiv.2006.10214",
+            "matched": "10.48550/arxiv.2006.10214"
+          },
+          {
+            "name": "url_present",
+            "status": "passed",
+            "url": "http://arxiv.org/abs/2006.10214"
+          }
+        ],
+        "flags": [],
+        "matched_metadata": {
+          "provider": "openalex_doi",
+          "title": "MediaPipe Hands: On-device Real-time Hand Tracking",
+          "doi": "10.48550/arxiv.2006.10214",
+          "authors": [
+            "Fan Zhang",
+            "Valentin Bazarevsky",
+            "Andrey Vakunov",
+            "Andrei Tkachenka",
+            "Sung, George",
+            "Chuo-Ling Chang",
+            "Grundmann, Matthias"
+          ],
+          "year": 2020,
+          "url": "http://arxiv.org/abs/2006.10214",
+          "container_title": "arXiv",
+          "issn": [
+            "2331-8422"
+          ],
+          "citations": 1810,
+          "abstract": "We present a real-time on-device hand tracking pipeline that predicts hand skeleton from single RGB camera for AR/VR applications. The pipeline consists of two models: 1) a palm detector, 2) a hand landmark model. It's implemented via MediaPipe, a framework for building cross-platform ML solutions. The proposed model and pipeline architecture demonstrates real-time inference speed on mobile GPUs and high prediction quality. MediaPipe Hands is open sourced at https://mediapipe.dev."
+        }
+      },
+      "quote_accuracy": {
+        "status": "verified",
+        "checks": [
+          {
+            "id": "q1",
+            "status": "passed",
+            "score": 1.0,
+            "source": "abstract_metadata",
+            "matched_excerpt": "We present a real-time on-device hand tracking pipeline that predicts hand skeleton from single RGB camera for AR/VR applications. The pipeline consists of two models: 1) a palm detector, 2) a hand landmark model. It's implemented via MediaPipe, a framework for building cross-platform ML solutions. The propos"
+          }
+        ],
+        "metadata_only": false,
+        "flags": []
+      },
+      "quality_credentials": {
+        "status": "credentialed",
+        "credentials": [
+          {
+            "type": "highly_cited",
+            "value": 1810,
+            "threshold": 500
+          }
+        ],
+        "flags": []
+      },
+      "reverification": {
+        "required": false,
+        "triggers": [],
+        "all_flags": [],
+        "rule": "重新走验真流程：缺 URL、仅 metadata、无权威凭据、DOI 不匹配任一出现即触发。"
+      },
+      "metadata_candidates": [
+        {
+          "provider": "openalex_doi",
+          "title": "MediaPipe Hands: On-device Real-time Hand Tracking",
+          "doi": "10.48550/arxiv.2006.10214",
+          "authors": [
+            "Fan Zhang",
+            "Valentin Bazarevsky",
+            "Andrey Vakunov",
+            "Andrei Tkachenka",
+            "Sung, George",
+            "Chuo-Ling Chang",
+            "Grundmann, Matthias"
+          ],
+          "year": 2020,
+          "url": "http://arxiv.org/abs/2006.10214",
+          "container_title": "arXiv",
+          "issn": [
+            "2331-8422"
+          ],
+          "citations": 1810,
+          "abstract": "We present a real-time on-device hand tracking pipeline that predicts hand skeleton from single RGB camera for AR/VR applications. The pipeline consists of two models: 1) a palm detector, 2) a hand landmark model. It's implemented via MediaPipe, a framework for building cross-platform ML solutions. The proposed model and pipeline architecture demonstrates real-time inference speed on mobile GPUs and high prediction quality. MediaPipe Hands is open sourced at https://mediapipe.dev."
+        },
+        {
+          "provider": "semantic_scholar_doi",
+          "title": "MediaPipe Hands: On-device Real-time Hand Tracking",
+          "doi": "10.48550/arxiv.2006.10214",
+          "authors": [
+            "Fan Zhang",
+            "Valentin Bazarevsky",
+            "Andrey Vakunov",
+            "Andrei Tkachenka",
+            "George Sung",
+            "Chuo-Ling Chang",
+            "Matthias Grundmann"
+          ],
+          "year": 2020,
+          "url": "https://www.semanticscholar.org/paper/84b19524609ad75f309be7f87bcea783e6ecd337",
+          "container_title": "arXiv.org",
+          "citations": 1320,
+          "influential_citations": 172,
+          "abstract": "We present a real-time on-device hand tracking pipeline that predicts hand skeleton from single RGB camera for AR/VR applications. The pipeline consists of two models: 1) a palm detector, 2) a hand landmark model. It's implemented via MediaPipe, a framework for building cross-platform ML solutions. The proposed model and pipeline architecture demonstrates real-time inference speed on mobile GPUs and high prediction quality. MediaPipe Hands is open sourced at https://mediapipe.dev."
+        },
+        {
+          "provider": "crossref_search",
+          "title": "A Novel and Real-Time Hand Tracking Algorithm for Gesture Manipulation",
+          "doi": "10.1007/978-3-319-01766-2_16",
+          "authors": [
+            "Zhiqin Zhang"
+          ],
+          "year": 2014,
+          "url": "https://doi.org/10.1007/978-3-319-01766-2_16",
+          "container_title": "Lecture Notes in Electrical Engineering",
+          "issn": [
+            "1876-1100",
+            "1876-1119"
+          ],
+          "abstract": ""
+        },
+        {
+          "provider": "crossref_search",
+          "title": "Hand Gesture Tracking Based on Particle Filtering Aiming at Real-time Performance",
+          "doi": "10.12733/jics20101493",
+          "authors": [
+            "Qiuyu Zhang"
+          ],
+          "year": 2013,
+          "url": "https://doi.org/10.12733/jics20101493",
+          "container_title": "Journal of Information and Computational Science",
+          "issn": [
+            "1548-7741"
+          ],
+          "abstract": ""
+        },
+        {
+          "provider": "crossref_search",
+          "title": "Real-Time Compressive Tracking",
+          "doi": "10.1007/978-3-642-33712-3_62",
+          "authors": [
+            "Kaihua Zhang",
+            "Lei Zhang",
+            "Ming-Hsuan Yang"
+          ],
+          "year": 2012,
+          "url": "https://doi.org/10.1007/978-3-642-33712-3_62",
+          "container_title": "Lecture Notes in Computer Science",
+          "issn": [
+            "0302-9743",
+            "1611-3349"
+          ],
+          "abstract": ""
+        },
+        {
+          "provider": "crossref_search",
+          "title": "Real-Time Robust Hand Tracking Based on Camshift and Motion Velocity",
+          "doi": "10.1109/icdh.2014.11",
+          "authors": [
+            "Chenyang Chen",
+            "Mingmin Zhang",
+            "Kaijia Qiu",
+            "Zhigeng Pan"
+          ],
+          "year": 2014,
+          "url": "https://doi.org/10.1109/icdh.2014.11",
+          "container_title": "2014 5th International Conference on Digital Home",
+          "issn": [],
+          "abstract": ""
+        },
+        {
+          "provider": "crossref_search",
+          "title": "3D geometric features based real-time American sign language recognition using PointNet and MLP with MediaPipe hand skeleton detection",
+          "doi": "10.1016/j.measen.2024.101697",
+          "authors": [
+            "Yan Zhang",
+            "Gunther Notni"
+          ],
+          "year": 2025,
+          "url": "https://doi.org/10.1016/j.measen.2024.101697",
+          "container_title": "Measurement: Sensors",
+          "issn": [
+            "2665-9174"
+          ],
+          "abstract": ""
+        },
+        {
+          "provider": "openalex_search",
+          "title": "MediaPipe Hands: On-device Real-time Hand Tracking",
+          "doi": "10.48550/arxiv.2006.10214",
+          "authors": [
+            "Fan Zhang",
+            "Valentin Bazarevsky",
+            "Andrey Vakunov",
+            "Andrei Tkachenka",
+            "Sung, George",
+            "Chuo-Ling Chang",
+            "Grundmann, Matthias"
+          ],
+          "year": 2020,
+          "url": "http://arxiv.org/abs/2006.10214",
+          "container_title": "arXiv",
+          "issn": [
+            "2331-8422"
+          ],
+          "citations": 1810,
+          "abstract": "We present a real-time on-device hand tracking pipeline that predicts hand skeleton from single RGB camera for AR/VR applications. The pipeline consists of two models: 1) a palm detector, 2) a hand landmark model. It's implemented via MediaPipe, a framework for building cross-platform ML solutions. The proposed model and pipeline architecture demonstrates real-time inference speed on mobile GPUs and high prediction quality. MediaPipe Hands is open sourced at https://mediapipe.dev."
+        },
+        {
+          "provider": "openalex_search",
+          "title": "On-device Real-time Hand Gesture Recognition",
+          "doi": "10.48550/arxiv.2111.00038",
+          "authors": [
+            "Sung, George",
+            "Kanstantsin Sokal",
+            "Esha Uboweja",
+            "Valentin Bazarevsky",
+            "Jonathan Baccash",
+            "Eduard Gabriel Băzăvan",
+            "Chuo-Ling Chang",
+            "Grundmann, Matthias"
+          ],
+          "year": 2021,
+          "url": "http://arxiv.org/abs/2111.00038",
+          "container_title": "arXiv",
+          "issn": [
+            "2331-8422"
+          ],
+          "citations": 63,
+          "abstract": "We present an on-device real-time hand gesture recognition (HGR) system, which detects a set of predefined static gestures from a single RGB camera. The system consists of two parts: a hand skeleton tracker and a gesture classifier. We use MediaPipe Hands as the basis of the hand skeleton tracker, improve the keypoint accuracy, and add the estimation of 3D keypoints in a world metric space. We create two different gesture classifiers, one based on heuristics and the other using neural networks (NN)."
+        },
+        {
+          "provider": "openalex_search",
+          "title": "Air Canvas: Hand Tracking Using OpenCV and MediaPipe",
+          "doi": "10.2139/ssrn.4527784",
+          "authors": [
+            "Tamalampudi Hemaa Chandhan",
+            "Kavin Kumar T R",
+            "Nishant Raj",
+            "Neelam Nanda Kishore Reddy",
+            "Mohammed Zabeeulla A N"
+          ],
+          "year": 2023,
+          "url": "https://doi.org/10.2139/ssrn.4527784",
+          "container_title": "SSRN Electronic Journal",
+          "issn": [
+            "1556-5068"
+          ],
+          "citations": 9,
+          "abstract": ""
+        },
+        {
+          "provider": "openalex_search",
+          "title": "Utilization of Digital Drawing Program With Hand Tracking Using the Mediapipe Framework",
+          "doi": "10.61132/ijmeal.v1i4.112",
+          "authors": [
+            "Jovita Nabilah Azizi",
+            "Ester Olivia Silalahi",
+            "Rafli Damara",
+            "Muhammad Farhan Fahrezy",
+            "Fikri Saputra",
+            "Gema Parasti Mindara",
+            "Endang Purnama Giri"
+          ],
+          "year": 2024,
+          "url": "http://dx.doi.org/10.61132/ijmeal.v1i4.112",
+          "container_title": "International Journal of Multilingual Education and Applied Linguistics",
+          "issn": [
+            "3046-8302",
+            "3046-8779"
+          ],
+          "citations": 1,
+          "abstract": "This research focuses on the use of hand tracking technology in a drawing program based on the MediaPipe framework. The aim of this study is to develop a digital drawing system that can track hand movements in real-time without additional input devices like a mouse or stylus. This technology utilizes computer vision algorithms to detect and track the user's hand movements, which are then translated into strokes on the screen. The study employs a descriptive-qualitative method with a software experimentation approach. The results show that the system has a high level of accuracy and is responsive to hand movements, providing a more natural and intuitive user experience. The implications of this research are significant in supporting technology-based educational and creative applications."
+        },
+        {
+          "provider": "openalex_search",
+          "title": "Hand Gesture Controlled Presentation using OpenCV and MediaPipe",
+          "doi": "10.46647/ijetms.2023.v07i04.046",
+          "authors": [
+            "S Sruthi",
+            "S. Swetha"
+          ],
+          "year": 2023,
+          "url": "https://doi.org/10.46647/ijetms.2023.v07i04.046",
+          "container_title": "International Journal of Engineering Technology and Management Sciences",
+          "issn": [
+            "2581-4621"
+          ],
+          "citations": 10,
+          "abstract": "In today's digital era, presentations play a crucial role in various domains, ranging from education to business. However, traditional manual presentation methods, reliant on input devices such as keyboards or clickers, have inherent limitations in terms of mobility, interactivity, and user experience. To address these limitations, gesture-controlled presentations have emerged as a promising solution, harnessing the power of computer vision techniques to interpret hand gestures and enable natural interaction with presentation content. This paper presents a comprehensive system for hand gesture-controlled presentations using OpenCV and MediaPipe libraries. OpenCV is employed to capture video input from a webcam, while MediaPipe is utilized for hand tracking and landmark extraction. By analyzing finger positions and movements, the system accurately recognizes predefined gestures. Presenters can seamlessly control the slides, hold a pointer, annotate the content, and engage with the audience in a more interactive manner. The responsiveness and real-time performance contribute to an enhanced presentation experience."
+        },
+        {
+          "provider": "openalex_search",
+          "title": "MediaPipe Hands: On-device Real-time Hand Tracking",
+          "doi": "10.48550/arxiv.2006.10214",
+          "authors": [
+            "Fan Zhang",
+            "Valentin Bazarevsky",
+            "Andrey Vakunov",
+            "Andrei Tkachenka",
+            "Sung, George",
+            "Chuo-Ling Chang",
+            "Grundmann, Matthias"
+          ],
+          "year": 2020,
+          "url": "http://arxiv.org/abs/2006.10214",
+          "container_title": "arXiv",
+          "issn": [
+            "2331-8422"
+          ],
+          "citations": 1810,
+          "abstract": "We present a real-time on-device hand tracking pipeline that predicts hand skeleton from single RGB camera for AR/VR applications. The pipeline consists of two models: 1) a palm detector, 2) a hand landmark model. It's implemented via MediaPipe, a framework for building cross-platform ML solutions. The proposed model and pipeline architecture demonstrates real-time inference speed on mobile GPUs and high prediction quality. MediaPipe Hands is open sourced at https://mediapipe.dev."
+        },
+        {
+          "provider": "openalex_search",
+          "title": "Real Time Hand Tracking as a User Input Device",
+          "doi": "10.1007/978-3-642-24788-0_17",
+          "authors": [
+            "Kittasil Silanon",
+            "Nikom Suvonvorn"
+          ],
+          "year": 2011,
+          "url": "https://doi.org/10.1007/978-3-642-24788-0_17",
+          "container_title": "Lecture notes in computer science",
+          "issn": [
+            "0302-9743",
+            "1611-3349"
+          ],
+          "citations": 17,
+          "abstract": ""
+        },
+        {
+          "provider": "openalex_search",
+          "title": "Real Time Hand Tracking and Gesture Recognition as a 3D Input Device for Graphical Applications",
+          "doi": "10.1007/978-1-4471-0943-3_11",
+          "authors": [
+            "Richard Bowden",
+            "Tony Heap",
+            "David Hogg"
+          ],
+          "year": 1997,
+          "url": "https://doi.org/10.1007/978-1-4471-0943-3_11",
+          "container_title": "Springer eBooks",
+          "issn": [],
+          "citations": 7,
+          "abstract": ""
+        },
+        {
+          "provider": "openalex_search",
+          "title": "Impaired hand movement tracking device with real-time visual feedback",
+          "doi": "10.1109/mecbme.2016.7745411",
+          "authors": [
+            "Houssam N. Hneineh",
+            "Alaa A. Moselmani",
+            "Ali Hage-Diab",
+            "Soha Saleh"
+          ],
+          "year": 2016,
+          "url": "https://doi.org/10.1109/mecbme.2016.7745411",
+          "container_title": "Middle East Conference on Biomedical Engineering",
+          "issn": [],
+          "citations": 1,
+          "abstract": "This article describes the design and development of an electronic data glove to study hand movement of individuals with movement impairments due to brain injury. Customized stretch sensors were used to measure the five metacarpophalangeal joint angles. The main features of the device are cost-effective, lightweight, and high memory capacity. It records the bending angle of all 5 metacarpophalangeal joints and uses these data in real-time for visual feedback. In addition, the device provides users with real-time visual feedback of his or her movement. An SD card shield was used to save the collected data for further analysis and evaluation. Acquired data provide useful information about finger's range of motion and percentage of hand movement during the day."
+        },
+        {
+          "provider": "openalex_search",
+          "title": "Real-time Medical Devices Inventory Tracking – a Hands-on Experience",
+          "doi": "10.1109/noms56928.2023.10154401",
+          "authors": [
+            "Bruno Rodrigues",
+            "Eder J. Scheid",
+            "Julius Willems",
+            "Burkhard Stiller"
+          ],
+          "year": 2023,
+          "url": "http://dx.doi.org/10.1109/noms56928.2023.10154401",
+          "container_title": "IEEE/IFIP Network Operations and Management Symposium (NOMS)",
+          "issn": [],
+          "citations": 3,
+          "abstract": "The recent pandemic posed a challenge to several healthcare systems, exposing limited resources and inefficiency in managing PMDs (Portable Medical Devices). This paper reports the experience of an approach enabling hospitals to efficiently find their resources and maximize the usage of PMDs in emergency situations, such as pandemics or natural disasters, when a sudden increase in demand may be anticipated. The key novelty relies on the use of smartphones provided to hospital employees replacing typical stationary gateways spread across a hospital, functioning as mobile gateways with a front-end that assists staff in locating PMDs. As employees approach tagged PMDs, they update their locations in a real-time inventory tracker, delivering accurate data. Experiments were evaluated by contrasting two techniques (fingerprinting and multilateration) based on two different locations (an office and an apartment complex) in Zürich."
+        },
+        {
+          "provider": "openalex_search",
+          "title": "VNect: real-time 3D human pose estimation with a single RGB camera",
+          "doi": "10.1145/3072959.3073596",
+          "authors": [
+            "Dushyant Mehta",
+            "Srinath Sridhar",
+            "Oleksandr Sotnychenko",
+            "Helge Rhodin",
+            "Mohammad Shafiei",
+            "Hans‐Peter Seidel",
+            "Weipeng Xu",
+            "Dan Casas",
+            "Christian Theobalt"
+          ],
+          "year": 2017,
+          "url": "https://doi.org/10.1145/3072959.3073596",
+          "container_title": "ACM Transactions on Graphics",
+          "issn": [
+            "0730-0301",
+            "1557-7368"
+          ],
+          "citations": 1344,
+          "abstract": "We present the first real-time method to capture the full global 3D skeletal pose of a human in a stable, temporally consistent manner using a single RGB camera. Our method combines a new convolutional neural network (CNN) based pose regressor with kinematic skeleton fitting. Our novel fully-convolutional pose formulation regresses 2D and 3D joint positions jointly in real time and does not require tightly cropped input frames. A real-time kinematic skeleton fitting method uses the CNN output to yield temporally stable 3D global pose reconstructions on the basis of a coherent kinematic skeleton. This makes our approach the first monocular RGB method usable in real-time applications such as 3D character control---thus far, the only monocular methods for such applications employed specialized RGB-D cameras. Our method's accuracy is quantitatively on par with the best offline 3D monocular RGB pose estimation methods. Our results are qualitatively comparable to, and sometimes better than, results from monocular RGB-D approaches, such as the Kinect. However, we show that our approach is more broadly applicable than RGB-D solutions, i.e., it works for outdoor scenes, community videos, and low quality commodity RGB cameras."
+        },
+        {
+          "provider": "openalex_search",
+          "title": "XNect: real-time multi-person 3D motion capture with a single RGB camera",
+          "doi": "10.1145/3386569.3392410",
+          "authors": [
+            "Dushyant Mehta",
+            "Oleksandr Sotnychenko",
+            "Franziska Mueller",
+            "Weipeng Xu",
+            "Mohamed Elgharib",
+            "Pascal Fua",
+            "Hans‐Peter Seidel",
+            "Helge Rhodin",
+            "Gerard Pons‐Moll",
+            "Christian Theobalt"
+          ],
+          "year": 2020,
+          "url": "https://doi.org/10.1145/3386569.3392410",
+          "container_title": "ACM Transactions on Graphics",
+          "issn": [
+            "0730-0301",
+            "1557-7368"
+          ],
+          "citations": 425,
+          "abstract": "We present a real-time approach for multi-person 3D motion capture at over 30 fps using a single RGB camera. It operates successfully in generic scenes which may contain occlusions by objects and by other people. Our method operates in subsequent stages. The first stage is a convolutional neural network (CNN) that estimates 2D and 3D pose features along with identity assignments for all visible joints of all individuals. We contribute a new architecture for this CNN, called SelecSLS Net , that uses novel selective long and short range skip connections to improve the information flow allowing for a drastically faster network without compromising accuracy. In the second stage, a fullyconnected neural network turns the possibly partial (on account of occlusion) 2D pose and 3D pose features for each subject into a complete 3D pose estimate per individual. The third stage applies space-time skeletal model fitting to the predicted 2D and 3D pose per subject to further reconcile the 2D and 3D pose, and enforce temporal coherence. Our method returns the full skeletal pose in joint angles for each subject. This is a further key distinction from previous work that do not produce joint angle results of a coherent skeleton in real time for multi-person scenes. The proposed system runs on consumer hardware at a previously unseen speed of more than 30 fps given 512x320 images as input while achieving state-of-the-art accuracy, which we will demonstrate on a range of challenging real-world scenes."
+        },
+        {
+          "provider": "openalex_search",
+          "title": "Markerless gait analysis based on a single RGB camera",
+          "doi": "10.1109/bsn.2018.8329654",
+          "authors": [
+            "Xiao Gu",
+            "Fani Deligianni",
+            "Benny P. L. Lo",
+            "Wanrui Chen",
+            "Guang‐Zhong Yang"
+          ],
+          "year": 2018,
+          "url": "https://doi.org/10.1109/bsn.2018.8329654",
+          "container_title": "Wearable and Implantable Body Sensor Networks",
+          "issn": [
+            "2376-8886"
+          ],
+          "citations": 68,
+          "abstract": "Gait analysis is an important tool for monitoring and preventing injuries as well as to quantify functional decline in neurological diseases and elderly people. In most cases, it is more meaningful to monitor patients in natural living environments with low-end equipment such as cameras and wearable sensors. However, inertial sensors cannot provide enough details on angular dynamics. This paper presents a method that uses a single RGB camera to track the 2D joint coordinates with state-of-the-art vision algorithms. Reconstruction of the 3D trajectories uses sparse representation of an active shape model. Subsequently, we extract gait features and validate our results in comparison with a state-of-the-art commercial multi-camera tracking system. Our results are comparable to those from the current literature based on depth cameras and optical markers to extract gait characteristics."
+        }
+      ]
+    },
+    {
+      "id": "one-euro-2012",
+      "input": {
+        "title": "1 € filter: a simple speed-based low-pass filter for noisy input in interactive systems",
+        "first_author": "Casiez",
+        "doi": "10.1145/2207676.2208639",
+        "url": "https://gery.casiez.net/1euro/",
+        "container_title": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+        "year": 2012,
+        "source_type": "conference_paper"
+      },
+      "authenticity": {
+        "status": "verified",
+        "checks": [
+          {
+            "name": "title_match",
+            "status": "passed",
+            "score": 1.0,
+            "matched_title": "1 € filter: a simple speed-based low-pass filter for noisy input in interactive systems"
+          },
+          {
+            "name": "first_author_match",
+            "status": "passed",
+            "expected": "Casiez",
+            "matched": "Géry Casiez"
+          },
+          {
+            "name": "year_match",
+            "status": "passed",
+            "expected": 2012,
+            "matched": 2012
+          },
+          {
+            "name": "doi_reverse_lookup",
+            "status": "passed",
+            "expected": "10.1145/2207676.2208639",
+            "matched": "10.1145/2207676.2208639"
+          },
+          {
+            "name": "url_present",
+            "status": "passed",
+            "url": "https://doi.org/10.1145/2207676.2208639"
+          }
+        ],
+        "flags": [],
+        "matched_metadata": {
+          "provider": "openalex_doi",
+          "title": "1 € filter: a simple speed-based low-pass filter for noisy input in interactive systems",
+          "doi": "10.1145/2207676.2208639",
+          "authors": [
+            "Géry Casiez",
+            "Nicolas Roussel",
+            "Daniel Vogel"
+          ],
+          "year": 2012,
+          "url": "https://doi.org/10.1145/2207676.2208639",
+          "container_title": "CHI Conference on Human Factors in Computing Systems",
+          "issn": [],
+          "citations": 588,
+          "abstract": "The 1 € filter (\"one Euro filter\") is a simple algorithm to filter noisy signals for high precision and responsiveness. It uses a first order low-pass filter with an adaptive cutoff frequency: at low speeds, a low cutoff stabilizes the signal by reducing jitter, but as speed increases, the cutoff is increased to reduce lag. The algorithm is easy to implement, uses very few resources, and with two easily understood parameters, it is easy to tune. In a comparison with other filters, the 1 € filter has less lag using a reference amount of jitter reduction."
+        }
+      },
+      "quote_accuracy": {
+        "status": "verified",
+        "checks": [
+          {
+            "id": "q1",
+            "status": "passed",
+            "score": 1.0,
+            "source": "abstract_metadata",
+            "matched_excerpt": "The 1 € filter (\"one Euro filter\") is a simple algorithm to filter noisy signals for high precision and responsiveness. It uses a first order low-pass filter with an adaptive cutoff frequency: at low speeds, a low cutoff stabilizes the signal by reducing jitter, but as speed increases, the cutoff i"
+          }
+        ],
+        "metadata_only": false,
+        "flags": []
+      },
+      "quality_credentials": {
+        "status": "credentialed",
+        "credentials": [
+          {
+            "type": "top_venue",
+            "value": "ACM CHI Conference on Human Factors in Computing Systems",
+            "evidence_url": "https://chi.acm.org/"
+          },
+          {
+            "type": "highly_cited",
+            "value": 588,
+            "threshold": 500
+          },
+          {
+            "type": "highly_cited_classic",
+            "value": 588,
+            "year": 2012,
+            "threshold": 500
+          }
+        ],
+        "flags": []
+      },
+      "reverification": {
+        "required": false,
+        "triggers": [],
+        "all_flags": [],
+        "rule": "重新走验真流程：缺 URL、仅 metadata、无权威凭据、DOI 不匹配任一出现即触发。"
+      },
+      "metadata_candidates": [
+        {
+          "provider": "crossref_doi",
+          "title": "1 € filter",
+          "doi": "10.1145/2207676.2208639",
+          "authors": [
+            "Géry Casiez",
+            "Nicolas Roussel",
+            "Daniel Vogel"
+          ],
+          "year": 2012,
+          "url": "https://doi.org/10.1145/2207676.2208639",
+          "container_title": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+          "issn": [],
+          "abstract": ""
+        },
+        {
+          "provider": "openalex_doi",
+          "title": "1 € filter: a simple speed-based low-pass filter for noisy input in interactive systems",
+          "doi": "10.1145/2207676.2208639",
+          "authors": [
+            "Géry Casiez",
+            "Nicolas Roussel",
+            "Daniel Vogel"
+          ],
+          "year": 2012,
+          "url": "https://doi.org/10.1145/2207676.2208639",
+          "container_title": "CHI Conference on Human Factors in Computing Systems",
+          "issn": [],
+          "citations": 588,
+          "abstract": "The 1 € filter (\"one Euro filter\") is a simple algorithm to filter noisy signals for high precision and responsiveness. It uses a first order low-pass filter with an adaptive cutoff frequency: at low speeds, a low cutoff stabilizes the signal by reducing jitter, but as speed increases, the cutoff is increased to reduce lag. The algorithm is easy to implement, uses very few resources, and with two easily understood parameters, it is easy to tune. In a comparison with other filters, the 1 € filter has less lag using a reference amount of jitter reduction."
+        },
+        {
+          "provider": "semantic_scholar_doi",
+          "title": "1 € filter: a simple speed-based low-pass filter for noisy input in interactive systems",
+          "doi": "10.1145/2207676.2208639",
+          "authors": [
+            "Géry Casiez",
+            "N. Roussel",
+            "Daniel Vogel"
+          ],
+          "year": 2012,
+          "url": "https://www.semanticscholar.org/paper/9dc90eec1eaeee77e17c21642597b871e8e7a6c8",
+          "container_title": "International Conference on Human Factors in Computing Systems",
+          "citations": 490,
+          "influential_citations": 31,
+          "abstract": null
+        },
+        {
+          "provider": "openalex_search",
+          "title": "1 € filter: a simple speed-based low-pass filter for noisy input in interactive systems",
+          "doi": "10.1145/2207676.2208639",
+          "authors": [
+            "Géry Casiez",
+            "Nicolas Roussel",
+            "Daniel Vogel"
+          ],
+          "year": 2012,
+          "url": "https://doi.org/10.1145/2207676.2208639",
+          "container_title": "CHI Conference on Human Factors in Computing Systems",
+          "issn": [],
+          "citations": 588,
+          "abstract": "The 1 € filter (\"one Euro filter\") is a simple algorithm to filter noisy signals for high precision and responsiveness. It uses a first order low-pass filter with an adaptive cutoff frequency: at low speeds, a low cutoff stabilizes the signal by reducing jitter, but as speed increases, the cutoff is increased to reduce lag. The algorithm is easy to implement, uses very few resources, and with two easily understood parameters, it is easy to tune. In a comparison with other filters, the 1 € filter has less lag using a reference amount of jitter reduction."
+        },
+        {
+          "provider": "openalex_search",
+          "title": "Keeping a Good Attitude: A Quaternion-Based Orientation Filter for IMUs and MARGs",
+          "doi": "10.3390/s150819302",
+          "authors": [
+            "Roberto Valenti",
+            "Ivan Dryanovski",
+            "Jizhong Xiao"
+          ],
+          "year": 2015,
+          "url": "https://doi.org/10.3390/s150819302",
+          "container_title": "Sensors",
+          "issn": [
+            "1424-8220"
+          ],
+          "citations": 440,
+          "abstract": "Orientation estimation using low cost sensors is an important task for Micro Aerial Vehicles (MAVs) in order to obtain a good feedback for the attitude controller. The challenges come from the low accuracy and noisy data of the MicroElectroMechanical System (MEMS) technology, which is the basis of modern, miniaturized inertial sensors. In this article, we describe a novel approach to obtain an estimation of the orientation in quaternion form from the observations of gravity and magnetic field. Our approach provides a quaternion estimation as the algebraic solution of a system from inertial/magnetic observations. We separate the problems of finding the \"tilt\" quaternion and the heading quaternion in two sub-parts of our system. This procedure is the key for avoiding the impact of the magnetic disturbances on the roll and pitch components of the orientation when the sensor is surrounded by unwanted magnetic flux. We demonstrate the validity of our method first analytically and then empirically using simulated data. We propose a novel complementary filter for MAVs that fuses together gyroscope data with accelerometer and magnetic field readings. The correction part of the filter is based on the method described above and works for both IMU (Inertial Measurement Unit) and MARG (Magnetic, Angular Rate, and Gravity) sensors. We evaluate the effectiveness of the filter and show that it significantly outperforms other common methods, using publicly available datasets with ground-truth data recorded during a real flight experiment of a micro quadrotor helicopter."
+        },
+        {
+          "provider": "openalex_search",
+          "title": "SVD-AE: Simple Autoencoders for Collaborative Filtering",
+          "doi": "10.24963/ijcai.2024/227",
+          "authors": [
+            "Seoyoung Hong",
+            "Jeongwhan Choi",
+            "Yeon-Chang Lee",
+            "Srijan Kumar",
+            "Noseong Park"
+          ],
+          "year": 2024,
+          "url": "https://doi.org/10.24963/ijcai.2024/227",
+          "container_title": "International Joint Conference on Artificial Intelligence",
+          "issn": [],
+          "citations": 24,
+          "abstract": "Collaborative filtering (CF) methods for recommendation systems have been extensively researched, ranging from matrix factorization and autoencoder-based to graph filtering-based methods. Recently, lightweight methods that require almost no training have been recently proposed to reduce overall computation. However, existing methods still have room to improve the trade-offs among accuracy, efficiency, and robustness. In particular, there are no well-designed closed-form studies for balanced CF in terms of the aforementioned trade-offs. In this paper, we design SVD-AE, a simple yet effective singular vector decomposition (SVD)-based linear autoencoder, whose closed-form solution can be defined based on SVD for CF. SVD-AE does not require iterative training processes as its closed-form solution can be calculated at once. Furthermore, given the noisy nature of the rating matrix, we explore the robustness against such noisy interactions of existing CF methods and our SVD-AE. As a result, we demonstrate that our simple design choice based on truncated SVD can be used to strengthen the noise robustness of the recommendation while improving efficiency. Code is available at https://github.com/seoyoungh/svd-ae."
+        },
+        {
+          "provider": "openalex_search",
+          "title": "Modeling of Recommendation System Based on Emotional Information and Collaborative Filtering",
+          "doi": "10.3390/s21061997",
+          "authors": [
+            "Tae-Yeun Kim",
+            "Hoon Ko",
+            "Sung-Hwan Kim",
+            "Ho-Da Kim"
+          ],
+          "year": 2021,
+          "url": "https://doi.org/10.3390/s21061997",
+          "container_title": "Sensors",
+          "issn": [
+            "1424-8220"
+          ],
+          "citations": 83,
+          "abstract": "Emotion information represents a user's current emotional state and can be used in a variety of applications, such as cultural content services that recommend music according to user emotional states and user emotion monitoring. To increase user satisfaction, recommendation methods must understand and reflect user characteristics and circumstances, such as individual preferences and emotions. However, most recommendation methods do not reflect such characteristics accurately and are unable to increase user satisfaction. In this paper, six human emotions (neutral, happy, sad, angry, surprised, and bored) are broadly defined to consider user speech emotion information and recommend matching content. The \"genetic algorithms as a feature selection method\" (GAFS) algorithm was used to classify normalized speech according to speech emotion information. We used a support vector machine (SVM) algorithm and selected an optimal kernel function for recognizing the six target emotions. Performance evaluation results for each kernel function revealed that the radial basis function (RBF) kernel function yielded the highest emotion recognition accuracy of 86.98%. Additionally, content data (images and music) were classified based on emotion information using factor analysis, correspondence analysis, and Euclidean distance. Finally, speech information that was classified based on emotions and emotion information that was recognized through a collaborative filtering technique were used to predict user emotional preferences and recommend content that matched user emotions in a mobile application."
+        },
+        {
+          "provider": "openalex_search",
+          "title": "Fast 4D Sheared Filtering for Interactive Rendering of Distribution Effects",
+          "doi": "10.1145/2816814",
+          "authors": [
+            "Ling‐Qi Yan",
+            "Soham Uday Mehta",
+            "Ravi Ramamoorthi",
+            "Frédo Durand"
+          ],
+          "year": 2015,
+          "url": "https://doi.org/10.1145/2816814",
+          "container_title": "ACM Transactions on Graphics",
+          "issn": [
+            "0730-0301",
+            "1557-7368"
+          ],
+          "citations": 41,
+          "abstract": "Soft shadows, depth of field, and diffuse global illumination are common distribution effects, usually rendered by Monte Carlo ray tracing. Physically correct, noise-free images can require hundreds or thousands of ray samples per pixel, and take a long time to compute. Recent approaches have exploited sparse sampling and filtering; the filtering is either fast (axis-aligned), but requires more input samples, or needs fewer input samples but is very slow (sheared). We present a new approach for fast sheared filtering on the GPU. Our algorithm factors the 4D sheared filter into four 1D filters. We derive complexity bounds for our method, showing that the per-pixel complexity is reduced from O ( n 2 l 2 ) to O ( nl ), where n is the linear filter width (filter size is O ( n 2 )) and l is the (usually very small) number of samples for each dimension of the light or lens per pixel (spp is l 2 ). We thus reduce sheared filtering overhead dramatically. We demonstrate rendering of depth of field, soft shadows and diffuse global illumination at interactive speeds. We reduce the number of samples needed by 5-8×, compared to axis-aligned filtering, and framerates are 4× faster for equal quality."
+        },
+        {
+          "provider": "crossref_search",
+          "title": "1 € filter",
+          "doi": "10.1145/2207676.2208639",
+          "authors": [
+            "Géry Casiez",
+            "Nicolas Roussel",
+            "Daniel Vogel"
+          ],
+          "year": 2012,
+          "url": "https://doi.org/10.1145/2207676.2208639",
+          "container_title": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+          "issn": [],
+          "abstract": ""
+        },
+        {
+          "provider": "crossref_search",
+          "title": "How low can you go?",
+          "doi": "10.1145/2470654.2466182",
+          "authors": [
+            "Jonathan Aceituno",
+            "Géry Casiez",
+            "Nicolas Roussel"
+          ],
+          "year": 2013,
+          "url": "https://doi.org/10.1145/2470654.2466182",
+          "container_title": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+          "issn": [],
+          "abstract": ""
+        },
+        {
+          "provider": "crossref_search",
+          "title": "An adaptive FIR filter for trajectory prediction and latency reduction in direct Human–Computer interactions",
+          "doi": "10.1016/j.conengprac.2019.07.011",
+          "authors": [
+            "S. Aranovskiy",
+            "R. Ushirobira",
+            "D. Efimov",
+            "G. Casiez"
+          ],
+          "year": 2019,
+          "url": "https://doi.org/10.1016/j.conengprac.2019.07.011",
+          "container_title": "Control Engineering Practice",
+          "issn": [
+            "0967-0661"
+          ],
+          "abstract": ""
+        },
+        {
+          "provider": "crossref_search",
+          "title": "Storyboard-Based Empirical Modelling of Touch Interface Performance",
+          "doi": "10.1145/3170427.3186479",
+          "authors": [
+            "Alix Goguey",
+            "Géry Casiez",
+            "Andy Cockburn",
+            "Carl Gutwin"
+          ],
+          "year": 2018,
+          "url": "https://doi.org/10.1145/3170427.3186479",
+          "container_title": "Extended Abstracts of the 2018 CHI Conference on Human Factors in Computing Systems",
+          "issn": [],
+          "abstract": ""
+        },
+        {
+          "provider": "crossref_search",
+          "title": "How Low Can Your Thumb Go? Investigating the Precision of Unidirectional Thumb Movements",
+          "doi": "10.1145/3772363.3799282",
+          "authors": [
+            "Ethan Eddy",
+            "Erik J Scheme",
+            "Géry Casiez",
+            "Scott Bateman"
+          ],
+          "year": 2026,
+          "url": "https://doi.org/10.1145/3772363.3799282",
+          "container_title": "Proceedings of the Extended Abstracts of the 2026 CHI Conference on Human Factors in Computing Systems",
+          "issn": [],
+          "abstract": ""
+        },
+        {
+          "provider": "openalex_search",
+          "title": "1 € filter: a simple speed-based low-pass filter for noisy input in interactive systems",
+          "doi": "10.1145/2207676.2208639",
+          "authors": [
+            "Géry Casiez",
+            "Nicolas Roussel",
+            "Daniel Vogel"
+          ],
+          "year": 2012,
+          "url": "https://doi.org/10.1145/2207676.2208639",
+          "container_title": "CHI Conference on Human Factors in Computing Systems",
+          "issn": [],
+          "citations": 588,
+          "abstract": "The 1 € filter (\"one Euro filter\") is a simple algorithm to filter noisy signals for high precision and responsiveness. It uses a first order low-pass filter with an adaptive cutoff frequency: at low speeds, a low cutoff stabilizes the signal by reducing jitter, but as speed increases, the cutoff is increased to reduce lag. The algorithm is easy to implement, uses very few resources, and with two easily understood parameters, it is easy to tune. In a comparison with other filters, the 1 € filter has less lag using a reference amount of jitter reduction."
+        },
+        {
+          "provider": "openalex_search",
+          "title": "A 1 GHz OTA-based low-pass filter with a high-speed automatic tuning scheme",
+          "doi": "10.1109/asscc.2007.4425717",
+          "authors": [
+            "Tien-Yu Lo",
+            "Chung-Chih Hung"
+          ],
+          "year": 2007,
+          "url": "https://doi.org/10.1109/asscc.2007.4425717",
+          "container_title": "IEEE Asian Solid-State Circuits Conference (A-SSCC)",
+          "issn": [],
+          "citations": 23,
+          "abstract": "A continuous-time 4th-order equiripple linear phase Gm-C filter with an automatic tuning circuit is presented. A high speed OTA based on the inverter structure is realized. The combined CMFF and CMFB circuit ensures the input and output common-mode stability. The gain performance could be maintained by combining a negative resistor at the output nodes. Transconductance tuning can be achieved by adjusting the bulk voltage by using the Deep-NWELL technology. Through the use of the OTA as a building block with a modified automatic tuning scheme, the filter -3 dB cutoff frequency is 1 GHz with the group delay less than 4% variation up to 1.5 fc frequency. The -43 dB of IM3 at filter cutoff frequency is obtained with -4 dbm two tone signals. Implemented in 0.18-mum CMOS process, the chip occupies 1mm2and consumes 175 mW at a 1.5-V supply voltage."
+        },
+        {
+          "provider": "openalex_search",
+          "title": "Wide-Speed-Range Sensorless Vector Control of Synchronous Reluctance Motors Based on Extended Programmable Cascaded Low-Pass Filters",
+          "doi": "10.1109/tie.2010.2066537",
+          "authors": [
+            "Ahmad Ghaderi",
+            "Tsuyoshi Hanamoto"
+          ],
+          "year": 2010,
+          "url": "https://doi.org/10.1109/tie.2010.2066537",
+          "container_title": "IEEE Transactions on Industrial Electronics",
+          "issn": [
+            "0278-0046",
+            "1557-9948"
+          ],
+          "citations": 44,
+          "abstract": "This paper proposes a new sensorless vector control of a synchronous reluctance motor for a wide range of speeds. The estimation of speed and rotor angle is based on extended programmable cascaded low-pass filters (LPFs), which effectively reduce the effects of direct-current (dc) offsets at low speeds. The effect of the number of LPF stages on output dc offset, estimation accuracy, and dynamic performance are determined, and their equations are developed. The determination of the number of LPF stages is based on these developed equations. Because the estimate of the rotor angle near-zero speed is possible, the motor start-up procedure can be done without complexity. The experimental results show that the estimated and the actual rotor angles are in agreement at very low and high speeds. Thus, sensorless vector control can be achieved over a wide range of speeds. In addition, motor start-up in a standstill condition is possible, and the transient response at low and high speeds is acceptable."
+        },
+        {
+          "provider": "openalex_search",
+          "title": "Design and simulation of tunable low-pass Gm-C filter with 1 GHz cutoff frequency based on CMOS inventers for high speed telecommunication applications",
+          "doi": "10.1007/s10470-019-01484-0",
+          "authors": [
+            "Mohammad Abdolmaleki",
+            "Massoud Dousti",
+            "Mohammad Bagher Tavakoli"
+          ],
+          "year": 2019,
+          "url": "https://doi.org/10.1007/s10470-019-01484-0",
+          "container_title": "Analog Integrated Circuits and Signal Processing",
+          "issn": [
+            "0925-1030",
+            "1573-1979"
+          ],
+          "citations": 13,
+          "abstract": ""
+        },
+        {
+          "provider": "openalex_search",
+          "title": "Instantaneous current and voltage control strategy in low-pass filter based sine-wave voltage DC/AC converter topology for adjustable speed PWM drive system",
+          "doi": "10.1109/isie.2002.1025837",
+          "authors": [
+            "R. Seliga",
+            "W. Koczara"
+          ],
+          "year": 2002,
+          "url": "https://doi.org/10.1109/isie.2002.1025837",
+          "container_title": "IEEE International Symposium on Industrial Electronics (ISIE)",
+          "issn": [],
+          "citations": 17,
+          "abstract": "The paper describes work on the development of a topology and control of a three-phase DC/AC PWM converter for an adjustable speed cage induction motor drive system. It is shown that the proposed instantaneous feedback control method of the PWM converter with the low-pass LC filter effectively reduces high frequency harmonics which can damage the motor bearings and insulation. The proposed control technique of the converter with instantaneous LC filter current and voltage feedback loops, is very effective in reducing the switching frequency component and provides high quality sine-wave variable frequency and amplitude voltage to the motor. Experimental verification of the proposed topology and control strategy is provided with 2.2 kW laboratory drive system with conventional cage induction motor. The high quality sinusoidal output voltage from proposed converter at different motor speeds is presented."
+        },
+        {
+          "provider": "crossref_search",
+          "title": "Characterizing Latency in Touch and Button-Equipped Interactive Systems",
+          "doi": "10.1145/3126594.3126606",
+          "authors": [
+            "Géry Casiez",
+            "Thomas Pietrzak",
+            "Damien Marchal",
+            "Sébastien Poulmane",
+            "Matthieu Falce",
+            "Nicolas Roussel"
+          ],
+          "year": 2017,
+          "url": "https://doi.org/10.1145/3126594.3126606",
+          "container_title": "Proceedings of the 30th Annual ACM Symposium on User Interface Software and Technology",
+          "issn": [],
+          "abstract": ""
+        },
+        {
+          "provider": "crossref_search",
+          "title": "Impact of form factors and input conditions on absolute indirect-touch pointing tasks",
+          "doi": "10.1145/2556288.2556997",
+          "authors": [
+            "Jérémie Gilliot",
+            "Géry Casiez",
+            "Nicolas Roussel"
+          ],
+          "year": 2014,
+          "url": "https://doi.org/10.1145/2556288.2556997",
+          "container_title": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+          "issn": [],
+          "abstract": ""
+        }
+      ]
+    },
+    {
+      "id": "orca-hand-2025",
+      "input": {
+        "title": "ORCA: An Open-Source, Reliable, Cost-Effective, Anthropomorphic Robotic Hand for Uninterrupted Dexterous Task Learning",
+        "first_author": "Christoph",
+        "doi": "10.1109/iros60139.2025.11246681",
+        "url": "https://arxiv.org/abs/2504.04259",
+        "container_title": "IEEE/RSJ International Conference on Intelligent Robots and Systems",
+        "year": 2025,
+        "source_type": "conference_paper"
+      },
+      "authenticity": {
+        "status": "verified",
+        "checks": [
+          {
+            "name": "title_match",
+            "status": "passed",
+            "score": 1.0,
+            "matched_title": "ORCA: An Open-Source, Reliable, Cost-Effective, Anthropomorphic Robotic Hand for Uninterrupted Dexterous Task Learning"
+          },
+          {
+            "name": "first_author_match",
+            "status": "passed",
+            "expected": "Christoph",
+            "matched": "Clemens C. Christoph"
+          },
+          {
+            "name": "year_match",
+            "status": "passed",
+            "expected": 2025,
+            "matched": 2025
+          },
+          {
+            "name": "doi_reverse_lookup",
+            "status": "passed",
+            "expected": "10.1109/iros60139.2025.11246681",
+            "matched": "10.1109/iros60139.2025.11246681"
+          },
+          {
+            "name": "url_present",
+            "status": "passed",
+            "url": "https://doi.org/10.1109/iros60139.2025.11246681"
+          }
+        ],
+        "flags": [],
+        "matched_metadata": {
+          "provider": "crossref_doi",
+          "title": "ORCA: An Open-Source, Reliable, Cost-Effective, Anthropomorphic Robotic Hand for Uninterrupted Dexterous Task Learning",
+          "doi": "10.1109/iros60139.2025.11246681",
+          "authors": [
+            "Clemens C. Christoph",
+            "Maximilian Eberlein",
+            "Filippos Katsimalis",
+            "Arturo Roberti",
+            "Aristotelis Sympetheros",
+            "Michel R. Vogt",
+            "Davide Liconti",
+            "Chenyu Yang",
+            "Barnabas Gavin Cangan",
+            "Ronan J. Hinchet",
+            "Robert K. Katzschmann"
+          ],
+          "year": 2025,
+          "url": "https://doi.org/10.1109/iros60139.2025.11246681",
+          "container_title": "2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+          "issn": [],
+          "abstract": ""
+        }
+      },
+      "quote_accuracy": {
+        "status": "verified",
+        "checks": [
+          {
+            "id": "q1",
+            "status": "passed",
+            "score": 1.0,
+            "source": "source_url",
+            "matched_excerpt": "tenance, limiting their accessibility for broader research and practical applications. What if the research community could get started with reliable dexterous hands within a day? We present the open-source ORCA hand, a reliable and anthropomorphic 17-DoF tendon-driven robotic hand with integrated tactile sensors, fully assembled in less than eight hours and built for a material cost below 2,000 CHF. We showcase ORCA's key design features such as popping joints, auto-calibration, and tensioning systems that significantly reduce complexity while increasing reliability, accuracy"
+          }
+        ],
+        "metadata_only": false,
+        "flags": []
+      },
+      "quality_credentials": {
+        "status": "uncredentialed",
+        "credentials": [],
+        "flags": [
+          "NO_AUTHORITY_CREDENTIAL"
+        ]
+      },
+      "reverification": {
+        "required": true,
+        "triggers": [
+          "NO_AUTHORITY_CREDENTIAL"
+        ],
+        "all_flags": [
+          "NO_AUTHORITY_CREDENTIAL"
+        ],
+        "rule": "重新走验真流程：缺 URL、仅 metadata、无权威凭据、DOI 不匹配任一出现即触发。"
+      },
+      "metadata_candidates": [
+        {
+          "provider": "crossref_doi",
+          "title": "ORCA: An Open-Source, Reliable, Cost-Effective, Anthropomorphic Robotic Hand for Uninterrupted Dexterous Task Learning",
+          "doi": "10.1109/iros60139.2025.11246681",
+          "authors": [
+            "Clemens C. Christoph",
+            "Maximilian Eberlein",
+            "Filippos Katsimalis",
+            "Arturo Roberti",
+            "Aristotelis Sympetheros",
+            "Michel R. Vogt",
+            "Davide Liconti",
+            "Chenyu Yang",
+            "Barnabas Gavin Cangan",
+            "Ronan J. Hinchet",
+            "Robert K. Katzschmann"
+          ],
+          "year": 2025,
+          "url": "https://doi.org/10.1109/iros60139.2025.11246681",
+          "container_title": "2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+          "issn": [],
+          "abstract": ""
+        },
+        {
+          "provider": "openalex_doi",
+          "title": "ORCA: An Open-Source, Reliable, Cost-Effective, Anthropomorphic Robotic Hand for Uninterrupted Dexterous Task Learning",
+          "doi": "10.1109/iros60139.2025.11246681",
+          "authors": [
+            "Clemens C. Christoph",
+            "Maximilian Eberlein",
+            "Filippos Katsimalis",
+            "Arturo Roberti",
+            "Aristotelis Sympetheros",
+            "Michel R. Vogt",
+            "Davide Liconti",
+            "Chenyu Yang",
+            "Barnabas Gavin Cangan",
+            "Ronan Hinchet",
+            "Robert Kevin Katzschmann"
+          ],
+          "year": 2025,
+          "url": "https://doi.org/10.1109/iros60139.2025.11246681",
+          "container_title": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+          "issn": [
+            "2153-0858"
+          ],
+          "citations": 54,
+          "abstract": "General-purpose robots should possess humanlike dexterity and agility to perform tasks with the same versatility as us. A human-like form factor further enables the use of vast datasets of human-hand interactions. However, the primary bottleneck in dexterous manipulation lies not only in software but arguably even more in hardware. Robotic hands that approach human capabilities are often prohibitively expensive, bulky, or require enterprise-level maintenance, limiting their accessibility for broader research and practical applications. What if the research community could get started with reliable dexterous hands within a day? We present the open-source ORCA hand, a reliable and anthropomorphic 17-DoF tendon-driven robotic hand with integrated tactile sensors, fully assembled in less than eight hours and built for a material cost below 2,000 CHF. We showcase ORCA’s key design features such as popping joints, auto-calibration, and tensioning systems that significantly reduce complexity while increasing reliability, accuracy, and robustness. We benchmark the ORCA hand across a variety of tasks, ranging from teleoperation and imitation learning to zero-shot sim-to-real reinforcement learning. Furthermore, we demonstrate its durability, withstanding more than 10,000 continuous operation cycles—equivalent to approximately 20 hours—without hardware failure, the only constraint being the duration of the experiment itself. Video is here: youtu.be/kUbPSYMmOds. Design files, source code, and documentation are available at srl.ethz.ch/orcahand."
+        },
+        {
+          "provider": "semantic_scholar_doi",
+          "title": "ORCA: An Open-Source, Reliable, Cost-Effective, Anthropomorphic Robotic Hand for Uninterrupted Dexterous Task Learning",
+          "doi": "10.1109/iros60139.2025.11246681",
+          "authors": [
+            "Clemens C. Christoph",
+            "Maximilian Eberlein",
+            "Filippos Katsimalis",
+            "Arturo Roberti",
+            "Aristotelis Sympetheros",
+            "Michel R. Vogt",
+            "Davide Liconti",
+            "Chen-Yu Yang",
+            "Barnabas Gavin Cangan",
+            "R. Hinchet",
+            "Robert K. Katzschmann"
+          ],
+          "year": 2025,
+          "url": "https://www.semanticscholar.org/paper/611b3e409a34b65a7e557494bc8e316344785abe",
+          "container_title": "IEEE/RJS International Conference on Intelligent RObots and Systems",
+          "citations": 56,
+          "influential_citations": 7,
+          "abstract": "General-purpose robots should possess humanlike dexterity and agility to perform tasks with the same versatility as us. A human-like form factor further enables the use of vast datasets of human-hand interactions. However, the primary bottleneck in dexterous manipulation lies not only in software but arguably even more in hardware. Robotic hands that approach human capabilities are often prohibitively expensive, bulky, or require enterprise-level maintenance, limiting their accessibility for broader research and practical applications. What if the research community could get started with reliable dexterous hands within a day? We present the open-source ORCA hand, a reliable and anthropomorphic 17-DoF tendon-driven robotic hand with integrated tactile sensors, fully assembled in less than eight hours and built for a material cost below 2,000 CHF. We showcase ORCA’s key design features such as popping joints, auto-calibration, and tensioning systems that significantly reduce complexity while increasing reliability, accuracy, and robustness. We benchmark the ORCA hand across a variety of tasks, ranging from teleoperation and imitation learning to zero-shot sim-to-real reinforcement learning. Furthermore, we demonstrate its durability, withstanding more than 10,000 continuous operation cycles—equivalent to approximately 20 hours—without hardware failure, the only constraint being the duration of the experiment itself. Video is here: youtu.be/kUbPSYMmOds. Design files, source code, and documentation are available at srl.ethz.ch/orcahand."
+        },
+        {
+          "provider": "crossref_search",
+          "title": "ORCA: An Open-Source, Reliable, Cost-Effective, Anthropomorphic Robotic Hand for Uninterrupted Dexterous Task Learning",
+          "doi": "10.1109/iros60139.2025.11246681",
+          "authors": [
+            "Clemens C. Christoph",
+            "Maximilian Eberlein",
+            "Filippos Katsimalis",
+            "Arturo Roberti",
+            "Aristotelis Sympetheros",
+            "Michel R. Vogt",
+            "Davide Liconti",
+            "Chenyu Yang",
+            "Barnabas Gavin Cangan",
+            "Ronan J. Hinchet",
+            "Robert K. Katzschmann"
+          ],
+          "year": 2025,
+          "url": "https://doi.org/10.1109/iros60139.2025.11246681",
+          "container_title": "2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+          "issn": [],
+          "abstract": ""
+        },
+        {
+          "provider": "crossref_search",
+          "title": "Towards a functional evaluation of manipulation performance in dexterous robotic hand design",
+          "doi": "10.1109/icra.2014.6907863",
+          "authors": [
+            "Maximo A. Roa",
+            "Zhaopeng Chen",
+            "Irene C. Staal",
+            "Jared N. Muirhead",
+            "Annika Maier",
+            "Benedikt Pleintinger",
+            "Christoph Borst",
+            "Neal Y. Lii"
+          ],
+          "year": 2014,
+          "url": "https://doi.org/10.1109/icra.2014.6907863",
+          "container_title": "2014 IEEE International Conference on Robotics and Automation (ICRA)",
+          "issn": [],
+          "abstract": ""
+        },
+        {
+          "provider": "crossref_search",
+          "title": "Effective Sulphur Hexafluoride Cycle Management: Climate Protection, Reliability And Cost Reduction Hand In Hand",
+          "doi": "10.1109/td48022.2026.11562010",
+          "authors": [
+            "Ulrich Ammer",
+            "Christoph Zielgschmid"
+          ],
+          "year": 2026,
+          "url": "https://doi.org/10.1109/td48022.2026.11562010",
+          "container_title": "2026 IEEE/PES Transmission and Distribution Conference and Exposition (T&amp;amp;D)",
+          "issn": [],
+          "abstract": ""
+        },
+        {
+          "provider": "crossref_search",
+          "title": "Effective Sulphur Hexafluoride Cycle Management: Climate Protection, Reliability And Cost Reduction Hand In Hand",
+          "doi": "10.1109/cepsi66359.2025.11403619",
+          "authors": [
+            "Ulrich Ammer",
+            "Christoph Zielgschmid"
+          ],
+          "year": 2025,
+          "url": "https://doi.org/10.1109/cepsi66359.2025.11403619",
+          "container_title": "2025 25th Conference of the Electric Power Supply Industry (CEPSI)",
+          "issn": [],
+          "abstract": ""
+        },
+        {
+          "provider": "crossref_search",
+          "title": "COMET: Cost-Efficient Open-Source Multicopter for Embedded Systems Teaching",
+          "doi": "10.36227/techrxiv.177222563.34103951/v1",
+          "authors": [
+            "Christoph Böhm",
+            "Roman Beneder"
+          ],
+          "year": 2026,
+          "url": "https://doi.org/10.36227/techrxiv.177222563.34103951/v1",
+          "container_title": "",
+          "issn": [],
+          "abstract": "In recent years, drones have emerged as transformative tools across various industries, including agriculture, logistics, surveillance, and environmental monitoring. The growing demand for drones is driven by advancements in embedded systems, artificial intelligence, and cyber-physical systems, which enable increasingly sophisticated autonomous operations. Designed as a cost-efficient, open-source multicopter platform, COMET is tailored for educational and research purposes in the fields of Embedded and Cyber-Physical Systems (ECPS). The platform emphasizes versatility, affordability, and accessibility, making it an ideal tool for project-based learning and interdisciplinary education at both Bachelor's and Master's levels. COMET's 3D-printed components enable rapid prototyping, while its modular architecture supports easy assembly, repair, and customization. The COMET drone's distinctive Y-frame design provides propulsion redundancy and supports front-heavy payloads. A standardized ESC connector interface on the front sides of the drone allows for easy integration with an embedded system of choice. The drone integrates state-of-the-art electronic components and offers a comprehensive build manual, ensuring accessibility for users with varying levels of expertise. By fostering independent problem-solving skills and interdisciplinary thinking, COMET prepares students for the challenges of Industry 5.0 and equips them with the technical expertise required for advancements in embedded systems, artificial intelligence, and rapid prototyping. Project Repository: https://github.com/uastw-embsys/comet"
+        },
+        {
+          "provider": "openalex_search",
+          "title": "ORCA: An Open-Source, Reliable, Cost-Effective, Anthropomorphic Robotic Hand for Uninterrupted Dexterous Task Learning",
+          "doi": "10.1109/iros60139.2025.11246681",
+          "authors": [
+            "Clemens C. Christoph",
+            "Maximilian Eberlein",
+            "Filippos Katsimalis",
+            "Arturo Roberti",
+            "Aristotelis Sympetheros",
+            "Michel R. Vogt",
+            "Davide Liconti",
+            "Chenyu Yang",
+            "Barnabas Gavin Cangan",
+            "Ronan Hinchet",
+            "Robert Kevin Katzschmann"
+          ],
+          "year": 2025,
+          "url": "https://doi.org/10.1109/iros60139.2025.11246681",
+          "container_title": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+          "issn": [
+            "2153-0858"
+          ],
+          "citations": 54,
+          "abstract": "General-purpose robots should possess humanlike dexterity and agility to perform tasks with the same versatility as us. A human-like form factor further enables the use of vast datasets of human-hand interactions. However, the primary bottleneck in dexterous manipulation lies not only in software but arguably even more in hardware. Robotic hands that approach human capabilities are often prohibitively expensive, bulky, or require enterprise-level maintenance, limiting their accessibility for broader research and practical applications. What if the research community could get started with reliable dexterous hands within a day? We present the open-source ORCA hand, a reliable and anthropomorphic 17-DoF tendon-driven robotic hand with integrated tactile sensors, fully assembled in less than eight hours and built for a material cost below 2,000 CHF. We showcase ORCA’s key design features such as popping joints, auto-calibration, and tensioning systems that significantly reduce complexity while increasing reliability, accuracy, and robustness. We benchmark the ORCA hand across a variety of tasks, ranging from teleoperation and imitation learning to zero-shot sim-to-real reinforcement learning. Furthermore, we demonstrate its durability, withstanding more than 10,000 continuous operation cycles—equivalent to approximately 20 hours—without hardware failure, the only constraint being the duration of the experiment itself. Video is here: youtu.be/kUbPSYMmOds. Design files, source code, and documentation are available at srl.ethz.ch/orcahand."
+        },
+        {
+          "provider": "openalex_search",
+          "title": "ORCA: An Open-Source, Reliable, Cost-Effective, Anthropomorphic Robotic Hand for Uninterrupted Dexterous Task Learning",
+          "doi": "10.3929/ethz-c-000790232",
+          "authors": [
+            "Clemens C. Christoph",
+            "Maximilian Eberlein",
+            "Filippos Katsimalis",
+            "Arturo Roberti",
+            "Aristotelis Sympetheros",
+            "Michel R. Vogt",
+            "Davide Liconti",
+            "Chenyu Yang",
+            "Barnabas Gavin Cangan",
+            "Ronan Hinchet",
+            "Robert Kevin Katzschmann"
+          ],
+          "year": 2025,
+          "url": "http://hdl.handle.net/20.500.11850/790232",
+          "container_title": "Repository for Publications and Research Data (ETH Zurich)",
+          "issn": [],
+          "citations": 0,
+          "abstract": "General-purpose robots should possess human-like dexterity and agility to perform tasks with the same versatility as us. A human-like form factor further enables the use of vast datasets of human-hand interactions. However, the primary bottleneck in dexterous manipulation lies not only in software but arguably even more in hardware. Robotic hands that approach human capabilities are often prohibitively expensive, bulky, or require enterprise-level maintenance, limiting their accessibility for broader research and practical applications. What if the research community could get started with reliable dexterous hands within a day? We present the open-source ORCA hand, a reliable and anthropomorphic 17-DoF tendon-driven robotic hand with integrated tactile sensors, fully assembled in less than eight hours and built for a material cost below 2,000 CHF. We showcase ORCA's key design features such as popping joints, auto-calibration, and tensioning systems that significantly reduce complexity while increasing reliability, accuracy, and robustness. We benchmark the ORCA hand across a variety of tasks, ranging from teleoperation and imitation learning to zero-shot sim-to-real reinforcement learning. Furthermore, we demonstrate its durability, withstanding more than 10,000 continuous operation cycles - equivalent to approximately 20 hours - without hardware failure, the only constraint being the duration of the experiment itself. Video is here: https://youtu.be/kUbPSYMmOds. Design files, source code, and documentation are available at https://srl.ethz.ch/orcahand."
+        },
+        {
+          "provider": "openalex_search",
+          "title": "Ruka-v2: Tendon Driven Open-Source Dexterous Hand with Wrist and Abduction for Robot Learning",
+          "doi": "10.48550/arxiv.2603.26660",
+          "authors": [
+            "Xinqi",
+            "Ruoxi Hu",
+            "Alejandro Ojeda Olarte",
+            "Zhuoran Chen",
+            "Kenny Ma",
+            "Charles Cheng Ji",
+            "Lerrel Pinto",
+            "Raunaq Bhirangi",
+            "Irmak Guzey"
+          ],
+          "year": 2026,
+          "url": "http://arxiv.org/abs/2603.26660",
+          "container_title": "arXiv",
+          "issn": [
+            "2331-8422"
+          ],
+          "citations": 7,
+          "abstract": "Lack of accessible and dexterous robot hardware has been a significant bottleneck to achieving human-level dexterity in robots. Last year, we released Ruka, a fully open-sourced, tendon-driven humanoid hand with 11 degrees of freedom - 2 per finger and 3 at the thumb - buildable for under $1,300. It was one of the first fully open-sourced humanoid hands, and introduced a novel data-driven approach to finger control that captures tendon dynamics within the control system. Despite these contributions, Ruka lacked two degrees of freedom essential for closely imitating human behavior: wrist mobility and finger adduction/abduction. In this paper, we introduce Ruka-v2: a fully open-sourced, tendon-driven humanoid hand featuring a decoupled 2-DOF parallel wrist and abduction/adduction at the fingers. The parallel wrist adds smooth, independent flexion/extension and radial/ulnar deviation, enabling manipulation in confined environments such as cabinets. Abduction enables motions such as grasping thin objects, in-hand rotation, and calligraphy. We present the design of Ruka-v2 and evaluate it against Ruka through user studies on teleoperated tasks, finding a 51.3% reduction in completion time and a 21.2% increase in success rate. We further demonstrate its full range of applications for robot learning: bimanual and single-arm teleoperation across 13 dexterous tasks, and autonomous policy learning on 3 tasks. All 3D print files, assembly instructions, controller software, and videos are available at https://ruka-hand-v2.github.io/ ."
+        },
+        {
+          "provider": "openalex_search",
+          "title": "ORCA: A Platform for Open-Source Dexterity Research",
+          "doi": "10.48550/arxiv.2606.14561",
+          "authors": [
+            "Francesco Capuano",
+            "Maximilian Eberlein",
+            "Fabrice Bourquin",
+            "Clemens C. Christoph"
+          ],
+          "year": 2026,
+          "url": "https://arxiv.org/abs/2606.14561",
+          "container_title": "arXiv",
+          "issn": [
+            "2331-8422"
+          ],
+          "citations": 0,
+          "abstract": "Robotics manipulation research increasingly focuses on two-finger parallel grippers for their effectiveness, affordability, and ease of teleoperation. Grippers are nonetheless limited by their form factor, often requiring bimanual setups even for simple reorientation tasks. Anthropomorphic hands are a more natural platform for dexterous robot learning -- closer to the human hand, and capable of learning from human video -- yet they remain hard to use in learning research: even where open and accessible hand hardware exists, the software for control, simulation, teleoperation, and retargeting is scattered in one-off code bases, and largely disconnected from the robot-learning ecosystem. In this work, we introduce the \\orca~learning stack, an open-source research stack for dexterity as a first-class robot learning domain. Our \\orca~stack unifies low-level control, simulation, teleoperation from a range of consumer platforms, and hand retargeting, behind a single interface, and integrates natively with popular robot-learning frameworks such as \\lerobot, so dexterous hand researchers can leverage the same data, training, and evaluation pipelines used for non-dexterous robot learning. We demonstrate a complete end-to-end workflow, collecting expert demonstrations of an in-hand reorientation task by teleoperation with a consumer-grade VR headset, training an autonomous policy with \\lerobot, and evaluating the learned policy in a fully reproducible and observable setup. We open-source the entire stack as a shared, reproducible foundation for dexterous-manipulation research."
+        },
+        {
+          "provider": "openalex_search",
+          "title": "A Benchmark of Dexterity for Anthropomorphic Robotic Hands",
+          "doi": "10.1109/lra.2026.3735899",
+          "authors": [
+            "Davide Liconti",
+            "Yuning Zhou",
+            "Yasunori Toshimitsu",
+            "Ronan Hinchet",
+            "Aurel X. Appius",
+            "Robert Kevin Katzschmann"
+          ],
+          "year": 2026,
+          "url": "https://doi.org/10.1109/lra.2026.3735899",
+          "container_title": "IEEE Robotics and Automation Letters",
+          "issn": [
+            "2377-3766",
+            "2377-3774"
+          ],
+          "citations": 4,
+          "abstract": "Dexterity is a central yet ambiguously defined concept in the design and evaluation of anthropomorphic robotic hands. In practice, the term is often used inconsistently, with different systems evaluated under disparate criteria, making meaningful comparisons across designs difficult. This highlights the need for a unified, performance-based definition of dexterity grounded in measurable outcomes rather than proxy metrics. In this work, we introduce POMDAR, a comprehensive dexterity benchmark that formalizes dexterity as task performance across a structured set of manipulation and grasping motions. The benchmark was systematically derived from established taxonomies in human motor control. It is implemented in both real-world and simulation and includes four manipulation configurations: vertical and horizontal configurations, continuous rotation, and pure grasping. The task designs contain mechanical scaffolding to constrain task motion, suppress compensatory strategies, and enable metrics to be measured unambiguously. We define a quantitative scoring metric combining task correctness and execution speed, effectively measuring dexterity as throughput. This enables objective, reproducible, and interpretable evaluation across different hand designs. POMDAR provides an open-source, standardized, and taxonomy-grounded benchmark for consistent comparison and evaluation of anthropomorphic robot hands to facilitate a systematic advancement of dexterous manipulation platforms. CAD, simulation files, and evaluation videos are publicly available at https://srl-ethz.github.io/POMDAR/."
+        },
+        {
+          "provider": "crossref_search",
+          "title": "ORCA: An Open-Source, Reliable, Cost-Effective, Anthropomorphic Robotic Hand for Uninterrupted Dexterous Task Learning",
+          "doi": "10.1109/iros60139.2025.11246681",
+          "authors": [
+            "Clemens C. Christoph",
+            "Maximilian Eberlein",
+            "Filippos Katsimalis",
+            "Arturo Roberti",
+            "Aristotelis Sympetheros",
+            "Michel R. Vogt",
+            "Davide Liconti",
+            "Chenyu Yang",
+            "Barnabas Gavin Cangan",
+            "Ronan J. Hinchet",
+            "Robert K. Katzschmann"
+          ],
+          "year": 2025,
+          "url": "https://doi.org/10.1109/iros60139.2025.11246681",
+          "container_title": "2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+          "issn": [],
+          "abstract": ""
+        },
+        {
+          "provider": "crossref_search",
+          "title": "Optimizing Configurations for 7-DoF Robotic Ultrasound Guidance in Radiotherapy of the Prostate",
+          "doi": "10.1109/embc.2019.8857245",
+          "authors": [
+            "Matthias Schluter",
+            "Christoph Furweger",
+            "Alexander Schlaefer"
+          ],
+          "year": 2019,
+          "url": "https://doi.org/10.1109/embc.2019.8857245",
+          "container_title": "2019 41st Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
+          "issn": [],
+          "abstract": ""
+        },
+        {
+          "provider": "crossref_search",
+          "title": "A Data-Driven Fixed-Structure Control Design Method with Application to a 2-DOF Gyroscope",
+          "doi": "10.1109/ccta.2018.8511429",
+          "authors": [
+            "Christoph Kammer",
+            "Alireza Karimi"
+          ],
+          "year": 2018,
+          "url": "https://doi.org/10.1109/ccta.2018.8511429",
+          "container_title": "2018 IEEE Conference on Control Technology and Applications (CCTA)",
+          "issn": [],
+          "abstract": ""
+        },
+        {
+          "provider": "crossref_search",
+          "title": "Radial extracorporeal shock wave therapy in flexor tendon pathology of the hand: A feasibility study",
+          "doi": "10.3233/thc-191654",
+          "authors": [
+            "Christoph Lutter",
+            "Volker Schöffl",
+            "Thilo Hotfiel",
+            "Christoph Schmitz",
+            "Stefan Milz",
+            "Peter Strohm"
+          ],
+          "year": 2020,
+          "url": "https://doi.org/10.3233/thc-191654",
+          "container_title": "Technology and Health Care",
+          "issn": [
+            "0928-7329",
+            "1878-7401"
+          ],
+          "abstract": ""
+        },
+        {
+          "provider": "crossref_search",
+          "title": "Anthropomorphic Behaviors of AI",
+          "doi": "10.2139/ssrn.6734723",
+          "authors": [
+            "Amir Karami",
+            "Christoph Lutz",
+            "Mohammad Hossein Jarrahi"
+          ],
+          "year": 2026,
+          "url": "https://doi.org/10.2139/ssrn.6734723",
+          "container_title": "",
+          "issn": [],
+          "abstract": "Anthropomorphism in artificial intelligence (AI) is a growing area of interest, as AI systems increasingly exhibit human-like expressions, behaviors and interaction styles. This research serves as a systematic observation and categorization of anthropomorphic behaviors in AI outputs. Anthropomorphic behavior refers to the deliberate or emergent manifestation of human-like expressions or linguistic cues in system outputs, such as demonstrating empathy. Using a behaviorally driven taxonomy, our study identifies key forms of anthropomorphic behaviors in the responses of ChatGPT and examines their implications for the theory, practice and ethics of AI systems. The taxonomy enables more nuanced detection of anthropomorphism, offering value to developers and policymakers in balancing the benefits with the potential risks. This work contributes to the academic discourse by providing a foundation for future efforts to refine, expand, and automate the detection of anthropomorphic behavior across diverse AI applications."
+        },
+        {
+          "provider": "openalex_search",
+          "title": "Integrated linkage-driven dexterous anthropomorphic robotic hand",
+          "doi": "10.1038/s41467-021-27261-0",
+          "authors": [
+            "Uikyum Kim",
+            "Dawoon Jung",
+            "Heeyoen Jeong",
+            "Jong-Woo Park",
+            "Hyun-Mok Jung",
+            "Joono Cheong",
+            "Hyouk Ryeol Choi",
+            "Hyunmin Do",
+            "Chanhun Park"
+          ],
+          "year": 2021,
+          "url": "https://doi.org/10.1038/s41467-021-27261-0",
+          "container_title": "Nature Communications",
+          "issn": [
+            "2041-1723"
+          ],
+          "citations": 288,
+          "abstract": "Robotic hands perform several amazing functions similar to the human hands, thereby offering high flexibility in terms of the tasks performed. However, developing integrated hands without additional actuation parts while maintaining important functions such as human-level dexterity and grasping force is challenging. The actuation parts make it difficult to integrate these hands into existing robotic arms, thus limiting their applicability. Based on a linkage-driven mechanism, an integrated linkage-driven dexterous anthropomorphic robotic hand called ILDA hand, which integrates all the components required for actuation and sensing and possesses high dexterity, is developed. It has the following features: 15-degree-of-freedom (20 joints), a fingertip force of 34N, compact size (maximum length: 218 mm) without additional parts, low weight of 1.1 kg, and tactile sensing capabilities. Actual manipulation tasks involving tools used in everyday life are performed with the hand mounted on a commercial robot arm."
+        },
+        {
+          "provider": "openalex_search",
+          "title": "ORCA: An Open-Source, Reliable, Cost-Effective, Anthropomorphic Robotic Hand for Uninterrupted Dexterous Task Learning",
+          "doi": "10.1109/iros60139.2025.11246681",
+          "authors": [
+            "Clemens C. Christoph",
+            "Maximilian Eberlein",
+            "Filippos Katsimalis",
+            "Arturo Roberti",
+            "Aristotelis Sympetheros",
+            "Michel R. Vogt",
+            "Davide Liconti",
+            "Chenyu Yang",
+            "Barnabas Gavin Cangan",
+            "Ronan Hinchet",
+            "Robert Kevin Katzschmann"
+          ],
+          "year": 2025,
+          "url": "https://doi.org/10.1109/iros60139.2025.11246681",
+          "container_title": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+          "issn": [
+            "2153-0858"
+          ],
+          "citations": 54,
+          "abstract": "General-purpose robots should possess humanlike dexterity and agility to perform tasks with the same versatility as us. A human-like form factor further enables the use of vast datasets of human-hand interactions. However, the primary bottleneck in dexterous manipulation lies not only in software but arguably even more in hardware. Robotic hands that approach human capabilities are often prohibitively expensive, bulky, or require enterprise-level maintenance, limiting their accessibility for broader research and practical applications. What if the research community could get started with reliable dexterous hands within a day? We present the open-source ORCA hand, a reliable and anthropomorphic 17-DoF tendon-driven robotic hand with integrated tactile sensors, fully assembled in less than eight hours and built for a material cost below 2,000 CHF. We showcase ORCA’s key design features such as popping joints, auto-calibration, and tensioning systems that significantly reduce complexity while increasing reliability, accuracy, and robustness. We benchmark the ORCA hand across a variety of tasks, ranging from teleoperation and imitation learning to zero-shot sim-to-real reinforcement learning. Furthermore, we demonstrate its durability, withstanding more than 10,000 continuous operation cycles—equivalent to approximately 20 hours—without hardware failure, the only constraint being the duration of the experiment itself. Video is here: youtu.be/kUbPSYMmOds. Design files, source code, and documentation are available at srl.ethz.ch/orcahand."
+        }
+      ]
+    },
+    {
+      "id": "mujoco-2012",
+      "input": {
+        "title": "MuJoCo: A physics engine for model-based control",
+        "first_author": "Todorov",
+        "doi": "10.1109/iros.2012.6386109",
+        "url": "https://ieeexplore.ieee.org/document/6386109",
+        "container_title": "2012 IEEE/RSJ International Conference on Intelligent Robots and Systems",
+        "year": 2012,
+        "source_type": "conference_paper"
+      },
+      "authenticity": {
+        "status": "verified",
+        "checks": [
+          {
+            "name": "title_match",
+            "status": "passed",
+            "score": 1.0,
+            "matched_title": "MuJoCo: A physics engine for model-based control"
+          },
+          {
+            "name": "first_author_match",
+            "status": "passed",
+            "expected": "Todorov",
+            "matched": "Emanuel Todorov"
+          },
+          {
+            "name": "year_match",
+            "status": "passed",
+            "expected": 2012,
+            "matched": 2012
+          },
+          {
+            "name": "doi_reverse_lookup",
+            "status": "passed",
+            "expected": "10.1109/iros.2012.6386109",
+            "matched": "10.1109/iros.2012.6386109"
+          },
+          {
+            "name": "url_present",
+            "status": "passed",
+            "url": "https://doi.org/10.1109/iros.2012.6386109"
+          }
+        ],
+        "flags": [],
+        "matched_metadata": {
+          "provider": "crossref_doi",
+          "title": "MuJoCo: A physics engine for model-based control",
+          "doi": "10.1109/iros.2012.6386109",
+          "authors": [
+            "Emanuel Todorov",
+            "Tom Erez",
+            "Yuval Tassa"
+          ],
+          "year": 2012,
+          "url": "https://doi.org/10.1109/iros.2012.6386109",
+          "container_title": "2012 IEEE/RSJ International Conference on Intelligent Robots and Systems",
+          "issn": [],
+          "abstract": ""
+        }
+      },
+      "quote_accuracy": {
+        "status": "failed",
+        "checks": [
+          {
+            "id": "q1",
+            "status": "failed",
+            "score": 0.333,
+            "source": "source_url",
+            "matched_excerpt": "you re not a robot this requires javascript enable javascript and then reload the page"
+          }
+        ],
+        "metadata_only": false,
+        "flags": [
+          "QUOTE_UNVERIFIED"
+        ]
+      },
+      "quality_credentials": {
+        "status": "uncredentialed",
+        "credentials": [],
+        "flags": [
+          "NO_AUTHORITY_CREDENTIAL"
+        ]
+      },
+      "reverification": {
+        "required": true,
+        "triggers": [
+          "NO_AUTHORITY_CREDENTIAL"
+        ],
+        "all_flags": [
+          "NO_AUTHORITY_CREDENTIAL",
+          "QUOTE_UNVERIFIED"
+        ],
+        "rule": "重新走验真流程：缺 URL、仅 metadata、无权威凭据、DOI 不匹配任一出现即触发。"
+      },
+      "metadata_candidates": [
+        {
+          "provider": "crossref_doi",
+          "title": "MuJoCo: A physics engine for model-based control",
+          "doi": "10.1109/iros.2012.6386109",
+          "authors": [
+            "Emanuel Todorov",
+            "Tom Erez",
+            "Yuval Tassa"
+          ],
+          "year": 2012,
+          "url": "https://doi.org/10.1109/iros.2012.6386109",
+          "container_title": "2012 IEEE/RSJ International Conference on Intelligent Robots and Systems",
+          "issn": [],
+          "abstract": ""
+        },
+        {
+          "provider": "openalex_doi",
+          "title": "MuJoCo: A physics engine for model-based control",
+          "doi": "10.1109/iros.2012.6386109",
+          "authors": [
+            "Emanuel V. Todorov",
+            "Tom Erez",
+            "Yuval Tassa"
+          ],
+          "year": 2012,
+          "url": "https://doi.org/10.1109/iros.2012.6386109",
+          "container_title": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+          "issn": [
+            "2153-0858"
+          ],
+          "citations": 8976,
+          "abstract": "We describe a new physics engine tailored to model-based control. Multi-joint dynamics are represented in generalized coordinates and computed via recursive algorithms. Contact responses are computed via efficient new algorithms we have developed, based on the modern velocity-stepping approach which avoids the difficulties with spring-dampers. Models are specified using either a high-level C++ API or an intuitive XML file format. A built-in compiler transforms the user model into an optimized data structure used for runtime computation. The engine can compute both forward and inverse dynamics. The latter are well-defined even in the presence of contacts and equality constraints. The model can include tendon wrapping as well as actuator activation states (e.g. pneumatic cylinders or muscles). To facilitate optimal control applications and in particular sampling and finite differencing, the dynamics can be evaluated for different states and controls in parallel. Around 400,000 dynamics evaluations per second are possible on a 12-core machine, for a 3D homanoid with 18 dofs and 6 active contacts. We have already used the engine in a number of control applications. It will soon be made publicly available."
+        },
+        {
+          "provider": "semantic_scholar_doi",
+          "title": "MuJoCo: A physics engine for model-based control",
+          "doi": "10.1109/iros.2012.6386109",
+          "authors": [
+            "E. Todorov",
+            "Tom Erez",
+            "Yuval Tassa"
+          ],
+          "year": 2012,
+          "url": "https://www.semanticscholar.org/paper/b354ee518bfc1ac0d8ac447eece9edb69e92eae1",
+          "container_title": "2012 IEEE/RSJ International Conference on Intelligent Robots and Systems",
+          "citations": 8514,
+          "influential_citations": 935,
+          "abstract": null
+        },
+        {
+          "provider": "crossref_search",
+          "title": "MuJoCo: A physics engine for model-based control",
+          "doi": "10.1109/iros.2012.6386109",
+          "authors": [
+            "Emanuel Todorov",
+            "Tom Erez",
+            "Yuval Tassa"
+          ],
+          "year": 2012,
+          "url": "https://doi.org/10.1109/iros.2012.6386109",
+          "container_title": "2012 IEEE/RSJ International Conference on Intelligent Robots and Systems",
+          "issn": [],
+          "abstract": ""
+        },
+        {
+          "provider": "crossref_search",
+          "title": "Simulation tools for model-based robotics: Comparison of Bullet, Havok, MuJoCo, ODE and PhysX",
+          "doi": "10.1109/icra.2015.7139807",
+          "authors": [
+            "Tom Erez",
+            "Yuval Tassa",
+            "Emanuel Todorov"
+          ],
+          "year": 2015,
+          "url": "https://doi.org/10.1109/icra.2015.7139807",
+          "container_title": "2015 IEEE International Conference on Robotics and Automation (ICRA)",
+          "issn": [],
+          "abstract": ""
+        },
+        {
+          "provider": "crossref_search",
+          "title": "MuJoCo HAPTIX: A virtual reality system for hand manipulation",
+          "doi": "10.1109/humanoids.2015.7363441",
+          "authors": [
+            "Vikash Kumar",
+            "Emanuel Todorov"
+          ],
+          "year": 2015,
+          "url": "https://doi.org/10.1109/humanoids.2015.7363441",
+          "container_title": "2015 IEEE-RAS 15th International Conference on Humanoid Robots (Humanoids)",
+          "issn": [],
+          "abstract": ""
+        },
+        {
+          "provider": "crossref_search",
+          "title": "Convex and analytically-invertible dynamics with contacts and constraints: Theory and implementation in MuJoCo",
+          "doi": "10.1109/icra.2014.6907751",
+          "authors": [
+            "Emanuel Todorov"
+          ],
+          "year": 2014,
+          "url": "https://doi.org/10.1109/icra.2014.6907751",
+          "container_title": "2014 IEEE International Conference on Robotics and Automation (ICRA)",
+          "issn": [],
+          "abstract": ""
+        },
+        {
+          "provider": "crossref_search",
+          "title": "Exceptional Quantum Algebra for the Standard Model of Particle Physics",
+          "doi": "10.1007/978-981-15-7775-8_3",
+          "authors": [
+            "Ivan Todorov"
+          ],
+          "year": 2020,
+          "url": "https://doi.org/10.1007/978-981-15-7775-8_3",
+          "container_title": "Springer Proceedings in Mathematics &amp; Statistics",
+          "issn": [
+            "2194-1009",
+            "2194-1017"
+          ],
+          "abstract": ""
+        },
+        {
+          "provider": "openalex_search",
+          "title": "MuJoCo: A physics engine for model-based control",
+          "doi": "10.1109/iros.2012.6386109",
+          "authors": [
+            "Emanuel V. Todorov",
+            "Tom Erez",
+            "Yuval Tassa"
+          ],
+          "year": 2012,
+          "url": "https://doi.org/10.1109/iros.2012.6386109",
+          "container_title": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+          "issn": [
+            "2153-0858"
+          ],
+          "citations": 8976,
+          "abstract": "We describe a new physics engine tailored to model-based control. Multi-joint dynamics are represented in generalized coordinates and computed via recursive algorithms. Contact responses are computed via efficient new algorithms we have developed, based on the modern velocity-stepping approach which avoids the difficulties with spring-dampers. Models are specified using either a high-level C++ API or an intuitive XML file format. A built-in compiler transforms the user model into an optimized data structure used for runtime computation. The engine can compute both forward and inverse dynamics. The latter are well-defined even in the presence of contacts and equality constraints. The model can include tendon wrapping as well as actuator activation states (e.g. pneumatic cylinders or muscles). To facilitate optimal control applications and in particular sampling and finite differencing, the dynamics can be evaluated for different states and controls in parallel. Around 400,000 dynamics evaluations per second are possible on a 12-core machine, for a 3D homanoid with 18 dofs and 6 active contacts. We have already used the engine in a number of control applications. It will soon be made publicly available."
+        },
+        {
+          "provider": "openalex_search",
+          "title": "MuJoCo ROS: Integrating ROS with the MuJoCo Engine for Accurate and Scalable Robotic Simulation",
+          "doi": "10.1109/simpar62925.2025.10979045",
+          "authors": [
+            "David P. Leins",
+            "Robert Haschke",
+            "Helge Joachim Ritter"
+          ],
+          "year": 2025,
+          "url": "https://doi.org/10.1109/simpar62925.2025.10979045",
+          "container_title": "IEEE International Conference on Simulation, Modeling, and Programming for Autonomous Robots (SIMPAR)",
+          "issn": [],
+          "citations": 5,
+          "abstract": "Robotic simulation is a critical tool in research, enabling rapid prototyping, testing, and iterative development in controlled environments. Numerous simulation engines are available, each with unique strengths and limitations; however, only a select few are compatible with ROS or provide direct integration with its ecosystem. Recent work has identified MuJoCo as one of the most promising engines for high-fidelity simulation due to its advanced contact modeling, numerical stability, and computational performance. Despite these advantages, MuJoCo has lacked a dedicated ROS-compatible interface, limiting its use in ROS-based pipelines where precise physics and efficient dynamics are crucial. This work introduces MuJoCo ROS, a high-performance framework that combines MuJoCo’s advanced physics with ROS’s modular environment. By integrating ROS without modifying the core MuJoCo engine, MuJoCo ROS enables researchers to leverage sophisticated physics and customizable ROS-compatible functionality for robotics applications requiring precise dynamics and control."
+        },
+        {
+          "provider": "openalex_search",
+          "title": "Mujoco",
+          "doi": "10.21227/k4dz-fr31",
+          "authors": [
+            "Bo Zhao"
+          ],
+          "year": 2026,
+          "url": "https://doi.org/10.21227/k4dz-fr31",
+          "container_title": "IEEE DataPort",
+          "issn": [],
+          "citations": 0,
+          "abstract": "MuJoCo is a free and open source physics engine that aims to facilitate research and development in robotics, biomechanics, graphics and animation, and other areas where fast and accurate simulation is needed.MuJoCo offers a unique combination of speed, accuracy and modeling power, yet it is not merely a better simulator. Instead it is the first full-featured simulator designed from the ground up for the purpose of model-based optimization, and in particular optimization through contacts.MuJoCo makes it possible to scale up computationally-intensive techniques such optimal control, physically-consistent state estimation, system identification and automated mechanism design, and apply them to complex dynamical systems in contact-rich behaviors. It also has more traditional applications such as testing and validation of control schemes before deployment on physical robots, interactive scientific visualization, virtual environments, animation and gaming."
+        },
+        {
+          "provider": "openalex_search",
+          "title": "Graph networks as learnable physics engines for inference and control",
+          "doi": "10.48550/arxiv.1806.01242",
+          "authors": [
+            "Álvaro Sánchez‐González",
+            "Nicolas Heess",
+            "Jost Tobias Springenberg",
+            "Josh Merel",
+            "Martin Riedmiller",
+            "Raia T. Hadsell",
+            "Peter Battaglia"
+          ],
+          "year": 2018,
+          "url": "http://arxiv.org/abs/1806.01242",
+          "container_title": "arXiv",
+          "issn": [
+            "2331-8422"
+          ],
+          "citations": 799,
+          "abstract": "Understanding and interacting with everyday physical scenes requires rich knowledge about the structure of the world, represented either implicitly in a value or policy function, or explicitly in a transition model. Here we introduce a new class of learnable models--based on graph networks--which implement an inductive bias for object- and relation-centric representations of complex, dynamical systems. Our results show that as a forward model, our approach supports accurate predictions from real and simulated data, and surprisingly strong and efficient generalization, across eight distinct physical systems which we varied parametrically and structurally. We also found that our inference model can perform system identification. Our models are also differentiable, and support online planning via gradient-based trajectory optimization, as well as offline policy optimization. Our framework offers new opportunities for harnessing and exploiting rich knowledge about the world, and takes a key step toward building machines with more human-like representations of the world."
+        },
+        {
+          "provider": "openalex_search",
+          "title": "Mc-Mujoco: Simulating Articulated Robots with FSM Controllers in MuJoCo",
+          "doi": "10.1109/sii55687.2023.10039218",
+          "authors": [
+            "Rohan Singh",
+            "Pierre Gergondet",
+            "Fumio Kanehiro"
+          ],
+          "year": 2023,
+          "url": "https://doi.org/10.1109/sii55687.2023.10039218",
+          "container_title": "IEEE/SICE International Symposium on System Integration (SII)",
+          "issn": [],
+          "citations": 25,
+          "abstract": "For safe and reliable deployment of any robot controller on the real hardware platform, it is generally a necessary practice to comprehensively assess the performance of the controller with the specific robot in a realistic simulation environment beforehand. While there exist several software solutions that can provide the core physics engine for this purpose, it is often a cumbersome and error-prone effort to interface the simulation environment with the robot controller being evaluated. The controller may have a complex structure consisting of multiple states and transitions within a finite-state machine (FSM), and may even require user input through a GUI. In this work, we present mc-mujoco - an open-source software framework that forms an interface between the MuJoCo physics simulator and the mc-rtc robot control framework. We provide implementation details and describe the process for adding support for essentially any new robot. We also demonstrate and publish a sample FSM controller for bipedal locomotion and stable grasping of a rigid object by the HRP-5P humanoid robot in MuJoCo. The code and usage instructions for mc-mujoco, the developed robot modules, and the FSM controller are available online."
+        },
+        {
+          "provider": "crossref_search",
+          "title": "MuJoCo: A physics engine for model-based control",
+          "doi": "10.1109/iros.2012.6386109",
+          "authors": [
+            "Emanuel Todorov",
+            "Tom Erez",
+            "Yuval Tassa"
+          ],
+          "year": 2012,
+          "url": "https://doi.org/10.1109/iros.2012.6386109",
+          "container_title": "2012 IEEE/RSJ International Conference on Intelligent Robots and Systems",
+          "issn": [],
+          "abstract": ""
+        },
+        {
+          "provider": "crossref_search",
+          "title": "Exceptional Quantum Algebra for the Standard Model of Particle Physics",
+          "doi": "10.1007/978-981-15-7775-8_3",
+          "authors": [
+            "Ivan Todorov"
+          ],
+          "year": 2020,
+          "url": "https://doi.org/10.1007/978-981-15-7775-8_3",
+          "container_title": "Springer Proceedings in Mathematics &amp; Statistics",
+          "issn": [
+            "2194-1009",
+            "2194-1017"
+          ],
+          "abstract": ""
+        },
+        {
+          "provider": "crossref_search",
+          "title": "Model-based virtual product development and data control with PLM",
+          "doi": "10.1109/elma.2017.7955429",
+          "authors": [
+            "Dimitar Jetchev",
+            "George Todorov"
+          ],
+          "year": 2017,
+          "url": "https://doi.org/10.1109/elma.2017.7955429",
+          "container_title": "2017 15th International Conference on Electrical Machines, Drives and Power Systems (ELMA)",
+          "issn": [],
+          "abstract": ""
+        },
+        {
+          "provider": "crossref_search",
+          "title": "Mathematical Physics",
+          "doi": "10.1201/b10615-22",
+          "authors": [
+            "Ivan Todorov"
+          ],
+          "year": 2008,
+          "url": "https://doi.org/10.1201/b10615-22",
+          "container_title": "The Unravelers",
+          "issn": [],
+          "abstract": ""
+        },
+        {
+          "provider": "crossref_search",
+          "title": "Hydraulic Monitoring and Well Control Event Detection Using Model Based Analysis",
+          "doi": "10.4043/24803-ms",
+          "authors": [
+            "D. Todorov",
+            "G. Thonhauser"
+          ],
+          "year": 2014,
+          "url": "https://doi.org/10.4043/24803-ms",
+          "container_title": "Offshore Technology Conference-Asia",
+          "issn": [],
+          "abstract": "During the past decades the challenges involved in the petroleum exploration and production have dramatically increased. Extreme operating conditions such as highly deviated wells, deep water drilling or narrow pressure windows force the necessity for automatic and smart systems in order to successfully and safely accomplish all tasks. Solutions for such issues are provided by automatic monitoring and well control event detection systems which can significantly simplify the drilling process and unfold a new level of response time. The major challenge in hydraulic modeling is mainly due to the fact, that representing real conditions in a mathematical model is difficult to achieve. Careful parameter selection and required mathematical approximations is critical for the success of the model. This paper presents a new approach, supporting the driller in monitoring the hydraulic system and in the recognition of well control events at an early stage such, that proper counteractions can be initiated before any damage occurs. In this respect, a hydraulic real-time monitor based on sensor data has been developed, using artificial neural networks to compute, recognize and predict abnormal events in the wellbore. Preceding the numerical simulation, a data reliability and quality routine is initiated which assures the best use of the provided source data. The results of these advanced modeling techniques are presented to the driller, providing a detailed real time wellbore hydraulic overview including information on pump requirements, fracture and pore pressure limitations and hole cleaning requirements. Additionally the stand pipe pressure readings are overlaid on the calculated safe operating window, thus giving clear and accurate information of the hydraulic status in real time. The sufficient level of accuracy combined with a clear interface enables the driller to initiate immediate counteractions. In addition, the abnormal event recognition option contributes significantly to the drilling performance optimization."
+        },
+        {
+          "provider": "openalex_search",
+          "title": "MuJoCo: A physics engine for model-based control",
+          "doi": "10.1109/iros.2012.6386109",
+          "authors": [
+            "Emanuel V. Todorov",
+            "Tom Erez",
+            "Yuval Tassa"
+          ],
+          "year": 2012,
+          "url": "https://doi.org/10.1109/iros.2012.6386109",
+          "container_title": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+          "issn": [
+            "2153-0858"
+          ],
+          "citations": 8976,
+          "abstract": "We describe a new physics engine tailored to model-based control. Multi-joint dynamics are represented in generalized coordinates and computed via recursive algorithms. Contact responses are computed via efficient new algorithms we have developed, based on the modern velocity-stepping approach which avoids the difficulties with spring-dampers. Models are specified using either a high-level C++ API or an intuitive XML file format. A built-in compiler transforms the user model into an optimized data structure used for runtime computation. The engine can compute both forward and inverse dynamics. The latter are well-defined even in the presence of contacts and equality constraints. The model can include tendon wrapping as well as actuator activation states (e.g. pneumatic cylinders or muscles). To facilitate optimal control applications and in particular sampling and finite differencing, the dynamics can be evaluated for different states and controls in parallel. Around 400,000 dynamics evaluations per second are possible on a 12-core machine, for a 3D homanoid with 18 dofs and 6 active contacts. We have already used the engine in a number of control applications. It will soon be made publicly available."
+        },
+        {
+          "provider": "openalex_search",
+          "title": "Physics-Based Modeling and Control of Residual-Affected HCCI Engines",
+          "doi": "10.1115/1.3023125",
+          "authors": [
+            "Gregory M. Shaver",
+            "Joseph Christian Gerdes",
+            "Matthew J. Roelle"
+          ],
+          "year": 2009,
+          "url": "https://doi.org/10.1115/1.3023125",
+          "container_title": "Journal of Dynamic Systems Measurement and Control",
+          "issn": [
+            "0022-0434",
+            "1528-9028"
+          ],
+          "citations": 69,
+          "abstract": "Homogeneous charge compression ignition (HCCI) is a novel combustion strategy for IC engines that exhibits dramatic decreases in fuel consumption and exhaust emissions. Originally conceived in 1979, the HCCI methodology has been revisited several times by industry but has yet to be implemented because the process is difficult to control. To help address these control challenges, the authors here outline the first generalizable, validated, and experimentally implemented physics-based control methodology for residual-affected HCCI engines. Specifically, the paper describes the formulation and validation of a two-input, two-state control-oriented system model of the residual-affected HCCI process occurring in a single engine cylinder. The combustion timing and peak pressure are the model states, while the inducted gas composition and effective compression ratio are the model inputs. The resulting model accurately captures the system dynamics and allows the simultaneous, coordinated control of both in-cylinder pressure and combustion timing. To demonstrate this, an H2 optimal controller is synthesized from a linearized version of the model and used to dictate step changes in both combustion timing and peak pressure within about four to five engine cycles on an experimental test bed. The application of control also results in reductions in the standard deviation for both combustion timing and peak pressure. The approach therefore provides accurate mean tracking, as well as a reduction in cyclic dispersion. Another benefit of the simultaneous coordination of both control inputs is a reduction in the control effort required to elicit the desired response. Instead of using a peak pressure controller that must compensate for the effects of a combustion timing controller, and vice versa, the coordinated approach optimizes the use of both control inputs to regulate both outputs."
+        }
+      ]
+    }
+  ],
+  "code_trace": {
+    "run_id": "96e0cbb4-7c1c-4111-999c-52c91fc0c704",
+    "started_at": "2026-11-25T06:50:27.302654Z",
+    "completed_at": "2026-11-25T06:51:44.758659Z",
+    "tool_version": "1.0.0",
+    "python_version": "3.14.7",
+    "input_sha256": "1f8f6acc9941da683c70775d254eb55ac86866e3e30a60bcfa7e66b7d8d383a3",
+    "api_calls": [
+      {
+        "provider": "crossref",
+        "endpoint": "https://api.crossref.org/works/10.48550/arxiv.2006.10214",
+        "status": "http_error",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "provider": "openalex",
+        "endpoint": "https://api.openalex.org/works/https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2006.10214",
+        "status": "ok",
+        "http_status": 200,
+        "error": null
+      },
+      {
+        "provider": "semantic_scholar",
+        "endpoint": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.48550/arxiv.2006.10214?fields=title%2Cauthors%2Cyear%2Cvenue%2Curl%2CexternalIds%2CcitationCount%2CinfluentialCitationCount%2Cabstract",
+        "status": "ok",
+        "http_status": 200,
+        "error": null
+      },
+      {
+        "provider": "crossref",
+        "endpoint": "https://api.crossref.org/works?query.title=MediaPipe+Hands%3A+On-device+Real-time+Hand+Tracking&rows=5&query.author=Zhang",
+        "status": "ok",
+        "http_status": 200,
+        "error": null
+      },
+      {
+        "provider": "openalex",
+        "endpoint": "https://api.openalex.org/works?search=MediaPipe+Hands%3A+On-device+Real-time+Hand+Tracking&per-page=5",
+        "status": "ok",
+        "http_status": 200,
+        "error": null
+      },
+      {
+        "provider": "semantic_scholar",
+        "endpoint": "https://api.semanticscholar.org/graph/v1/paper/search?query=MediaPipe+Hands%3A+On-device+Real-time+Hand+Tracking&limit=5&fields=title%2Cauthors%2Cyear%2Cvenue%2Curl%2CexternalIds%2CcitationCount%2CinfluentialCitationCount%2Cabstract",
+        "status": "http_error",
+        "http_status": 429,
+        "error": "HTTP Error 429: "
+      },
+      {
+        "provider": "crossref",
+        "endpoint": "https://api.crossref.org/works?query.title=real-time+on-device+hand+tracking&rows=5&query.author=Zhang",
+        "status": "http_error",
+        "http_status": 429,
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      {
+        "provider": "openalex",
+        "endpoint": "https://api.openalex.org/works?search=real-time+on-device+hand+tracking&per-page=5",
+        "status": "ok",
+        "http_status": 200,
+        "error": null
+      },
+      {
+        "provider": "semantic_scholar",
+        "endpoint": "https://api.semanticscholar.org/graph/v1/paper/search?query=real-time+on-device+hand+tracking&limit=5&fields=title%2Cauthors%2Cyear%2Cvenue%2Curl%2CexternalIds%2CcitationCount%2CinfluentialCitationCount%2Cabstract",
+        "status": "http_error",
+        "http_status": 429,
+        "error": "HTTP Error 429: "
+      },
+      {
+        "provider": "crossref",
+        "endpoint": "https://api.crossref.org/works?query.title=single+RGB+camera&rows=5&query.author=Zhang",
+        "status": "http_error",
+        "http_status": 429,
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      {
+        "provider": "openalex",
+        "endpoint": "https://api.openalex.org/works?search=single+RGB+camera&per-page=5",
+        "status": "ok",
+        "http_status": 200,
+        "error": null
+      },
+      {
+        "provider": "semantic_scholar",
+        "endpoint": "https://api.semanticscholar.org/graph/v1/paper/search?query=single+RGB+camera&limit=5&fields=title%2Cauthors%2Cyear%2Cvenue%2Curl%2CexternalIds%2CcitationCount%2CinfluentialCitationCount%2Cabstract",
+        "status": "http_error",
+        "http_status": 429,
+        "error": "HTTP Error 429: "
+      },
+      {
+        "provider": "source_url",
+        "endpoint": "https://arxiv.org/abs/2006.10214",
+        "status": "ok",
+        "http_status": 200,
+        "error": null
+      },
+      {
+        "provider": "crossref",
+        "endpoint": "https://api.crossref.org/works/10.1145/2207676.2208639",
+        "status": "ok",
+        "http_status": 200,
+        "error": null
+      },
+      {
+        "provider": "openalex",
+        "endpoint": "https://api.openalex.org/works/https%3A%2F%2Fdoi.org%2F10.1145%2F2207676.2208639",
+        "status": "ok",
+        "http_status": 200,
+        "error": null
+      },
+      {
+        "provider": "semantic_scholar",
+        "endpoint": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1145/2207676.2208639?fields=title%2Cauthors%2Cyear%2Cvenue%2Curl%2CexternalIds%2CcitationCount%2CinfluentialCitationCount%2Cabstract",
+        "status": "ok",
+        "http_status": 200,
+        "error": null
+      },
+      {
+        "provider": "crossref",
+        "endpoint": "https://api.crossref.org/works?query.title=1+%E2%82%AC+filter%3A+a+simple+speed-based+low-pass+filter+for+noisy+input+in+interactive+systems&rows=5&query.author=Casiez",
+        "status": "http_error",
+        "http_status": 429,
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      {
+        "provider": "openalex",
+        "endpoint": "https://api.openalex.org/works?search=1+%E2%82%AC+filter%3A+a+simple+speed-based+low-pass+filter+for+noisy+input+in+interactive+systems&per-page=5",
+        "status": "ok",
+        "http_status": 200,
+        "error": null
+      },
+      {
+        "provider": "semantic_scholar",
+        "endpoint": "https://api.semanticscholar.org/graph/v1/paper/search?query=1+%E2%82%AC+filter%3A+a+simple+speed-based+low-pass+filter+for+noisy+input+in+interactive+systems&limit=5&fields=title%2Cauthors%2Cyear%2Cvenue%2Curl%2CexternalIds%2CcitationCount%2CinfluentialCitationCount%2Cabstract",
+        "status": "http_error",
+        "http_status": 429,
+        "error": "HTTP Error 429: "
+      },
+      {
+        "provider": "crossref",
+        "endpoint": "https://api.crossref.org/works?query.title=speed-based+low-pass+filter&rows=5&query.author=Casiez",
+        "status": "ok",
+        "http_status": 200,
+        "error": null
+      },
+      {
+        "provider": "openalex",
+        "endpoint": "https://api.openalex.org/works?search=speed-based+low-pass+filter&per-page=5",
+        "status": "ok",
+        "http_status": 200,
+        "error": null
+      },
+      {
+        "provider": "semantic_scholar",
+        "endpoint": "https://api.semanticscholar.org/graph/v1/paper/search?query=speed-based+low-pass+filter&limit=5&fields=title%2Cauthors%2Cyear%2Cvenue%2Curl%2CexternalIds%2CcitationCount%2CinfluentialCitationCount%2Cabstract",
+        "status": "http_error",
+        "http_status": 429,
+        "error": "HTTP Error 429: "
+      },
+      {
+        "provider": "crossref",
+        "endpoint": "https://api.crossref.org/works?query.title=noisy+input+in+interactive+systems&rows=5&query.author=Casiez",
+        "status": "ok",
+        "http_status": 200,
+        "error": null
+      },
+      {
+        "provider": "openalex",
+        "endpoint": "https://api.openalex.org/works?search=noisy+input+in+interactive+systems&per-page=5",
+        "status": "ok",
+        "http_status": 200,
+        "error": null
+      },
+      {
+        "provider": "semantic_scholar",
+        "endpoint": "https://api.semanticscholar.org/graph/v1/paper/search?query=noisy+input+in+interactive+systems&limit=5&fields=title%2Cauthors%2Cyear%2Cvenue%2Curl%2CexternalIds%2CcitationCount%2CinfluentialCitationCount%2Cabstract",
+        "status": "http_error",
+        "http_status": 429,
+        "error": "HTTP Error 429: "
+      },
+      {
+        "provider": "source_url",
+        "endpoint": "https://gery.casiez.net/1euro/",
+        "status": "ok",
+        "http_status": 200,
+        "error": null
+      },
+      {
+        "provider": "crossref",
+        "endpoint": "https://api.crossref.org/works/10.1109/iros60139.2025.11246681",
+        "status": "ok",
+        "http_status": 200,
+        "error": null
+      },
+      {
+        "provider": "openalex",
+        "endpoint": "https://api.openalex.org/works/https%3A%2F%2Fdoi.org%2F10.1109%2Firos60139.2025.11246681",
+        "status": "ok",
+        "http_status": 200,
+        "error": null
+      },
+      {
+        "provider": "semantic_scholar",
+        "endpoint": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1109/iros60139.2025.11246681?fields=title%2Cauthors%2Cyear%2Cvenue%2Curl%2CexternalIds%2CcitationCount%2CinfluentialCitationCount%2Cabstract",
+        "status": "ok",
+        "http_status": 200,
+        "error": null
+      },
+      {
+        "provider": "crossref",
+        "endpoint": "https://api.crossref.org/works?query.title=ORCA%3A+An+Open-Source%2C+Reliable%2C+Cost-Effective%2C+Anthropomorphic+Robotic+Hand+for+Uninterrupted+Dexterous+Task+Learning&rows=5&query.author=Christoph",
+        "status": "ok",
+        "http_status": 200,
+        "error": null
+      },
+      {
+        "provider": "openalex",
+        "endpoint": "https://api.openalex.org/works?search=ORCA%3A+An+Open-Source%2C+Reliable%2C+Cost-Effective%2C+Anthropomorphic+Robotic+Hand+for+Uninterrupted+Dexterous+Task+Learning&per-page=5",
+        "status": "ok",
+        "http_status": 200,
+        "error": null
+      },
+      {
+        "provider": "semantic_scholar",
+        "endpoint": "https://api.semanticscholar.org/graph/v1/paper/search?query=ORCA%3A+An+Open-Source%2C+Reliable%2C+Cost-Effective%2C+Anthropomorphic+Robotic+Hand+for+Uninterrupted+Dexterous+Task+Learning&limit=5&fields=title%2Cauthors%2Cyear%2Cvenue%2Curl%2CexternalIds%2CcitationCount%2CinfluentialCitationCount%2Cabstract",
+        "status": "http_error",
+        "http_status": 429,
+        "error": "HTTP Error 429: "
+      },
+      {
+        "provider": "crossref",
+        "endpoint": "https://api.crossref.org/works?query.title=anthropomorphic+17-DoF+tendon-driven+robotic+hand&rows=5&query.author=Christoph",
+        "status": "ok",
+        "http_status": 200,
+        "error": null
+      },
+      {
+        "provider": "openalex",
+        "endpoint": "https://api.openalex.org/works?search=anthropomorphic+17-DoF+tendon-driven+robotic+hand&per-page=5",
+        "status": "ok",
+        "http_status": 200,
+        "error": null
+      },
+      {
+        "provider": "semantic_scholar",
+        "endpoint": "https://api.semanticscholar.org/graph/v1/paper/search?query=anthropomorphic+17-DoF+tendon-driven+robotic+hand&limit=5&fields=title%2Cauthors%2Cyear%2Cvenue%2Curl%2CexternalIds%2CcitationCount%2CinfluentialCitationCount%2Cabstract",
+        "status": "http_error",
+        "http_status": 429,
+        "error": "HTTP Error 429: "
+      },
+      {
+        "provider": "crossref",
+        "endpoint": "https://api.crossref.org/works?query.title=uninterrupted+dexterous+task+learning&rows=5&query.author=Christoph",
+        "status": "ok",
+        "http_status": 200,
+        "error": null
+      },
+      {
+        "provider": "openalex",
+        "endpoint": "https://api.openalex.org/works?search=uninterrupted+dexterous+task+learning&per-page=5",
+        "status": "ok",
+        "http_status": 200,
+        "error": null
+      },
+      {
+        "provider": "semantic_scholar",
+        "endpoint": "https://api.semanticscholar.org/graph/v1/paper/search?query=uninterrupted+dexterous+task+learning&limit=5&fields=title%2Cauthors%2Cyear%2Cvenue%2Curl%2CexternalIds%2CcitationCount%2CinfluentialCitationCount%2Cabstract",
+        "status": "http_error",
+        "http_status": 429,
+        "error": "HTTP Error 429: "
+      },
+      {
+        "provider": "source_url",
+        "endpoint": "https://arxiv.org/abs/2504.04259",
+        "status": "ok",
+        "http_status": 200,
+        "error": null
+      },
+      {
+        "provider": "crossref",
+        "endpoint": "https://api.crossref.org/works/10.1109/iros.2012.6386109",
+        "status": "ok",
+        "http_status": 200,
+        "error": null
+      },
+      {
+        "provider": "openalex",
+        "endpoint": "https://api.openalex.org/works/https%3A%2F%2Fdoi.org%2F10.1109%2Firos.2012.6386109",
+        "status": "ok",
+        "http_status": 200,
+        "error": null
+      },
+      {
+        "provider": "semantic_scholar",
+        "endpoint": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1109/iros.2012.6386109?fields=title%2Cauthors%2Cyear%2Cvenue%2Curl%2CexternalIds%2CcitationCount%2CinfluentialCitationCount%2Cabstract",
+        "status": "ok",
+        "http_status": 200,
+        "error": null
+      },
+      {
+        "provider": "crossref",
+        "endpoint": "https://api.crossref.org/works?query.title=MuJoCo%3A+A+physics+engine+for+model-based+control&rows=5&query.author=Todorov",
+        "status": "ok",
+        "http_status": 200,
+        "error": null
+      },
+      {
+        "provider": "openalex",
+        "endpoint": "https://api.openalex.org/works?search=MuJoCo%3A+A+physics+engine+for+model-based+control&per-page=5",
+        "status": "ok",
+        "http_status": 200,
+        "error": null
+      },
+      {
+        "provider": "semantic_scholar",
+        "endpoint": "https://api.semanticscholar.org/graph/v1/paper/search?query=MuJoCo%3A+A+physics+engine+for+model-based+control&limit=5&fields=title%2Cauthors%2Cyear%2Cvenue%2Curl%2CexternalIds%2CcitationCount%2CinfluentialCitationCount%2Cabstract",
+        "status": "http_error",
+        "http_status": 429,
+        "error": "HTTP Error 429: "
+      },
+      {
+        "provider": "crossref",
+        "endpoint": "https://api.crossref.org/works?query.title=physics+engine+for+model-based+control&rows=5&query.author=Todorov",
+        "status": "ok",
+        "http_status": 200,
+        "error": null
+      },
+      {
+        "provider": "openalex",
+        "endpoint": "https://api.openalex.org/works?search=physics+engine+for+model-based+control&per-page=5",
+        "status": "ok",
+        "http_status": 200,
+        "error": null
+      },
+      {
+        "provider": "semantic_scholar",
+        "endpoint": "https://api.semanticscholar.org/graph/v1/paper/search?query=physics+engine+for+model-based+control&limit=5&fields=title%2Cauthors%2Cyear%2Cvenue%2Curl%2CexternalIds%2CcitationCount%2CinfluentialCitationCount%2Cabstract",
+        "status": "http_error",
+        "http_status": 429,
+        "error": "HTTP Error 429: "
+      },
+      {
+        "provider": "crossref",
+        "endpoint": "https://api.crossref.org/works?query.title=generalized+coordinates&rows=5&query.author=Todorov",
+        "status": "http_error",
+        "http_status": 429,
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      {
+        "provider": "openalex",
+        "endpoint": "https://api.openalex.org/works?search=generalized+coordinates&per-page=5",
+        "status": "ok",
+        "http_status": 200,
+        "error": null
+      },
+      {
+        "provider": "semantic_scholar",
+        "endpoint": "https://api.semanticscholar.org/graph/v1/paper/search?query=generalized+coordinates&limit=5&fields=title%2Cauthors%2Cyear%2Cvenue%2Curl%2CexternalIds%2CcitationCount%2CinfluentialCitationCount%2Cabstract",
+        "status": "http_error",
+        "http_status": 429,
+        "error": "HTTP Error 429: "
+      },
+      {
+        "provider": "source_url",
+        "endpoint": "https://ieeexplore.ieee.org/document/6386109",
+        "status": "ok",
+        "http_status": 202,
+        "error": null
+      }
+    ],
+    "attempts": [
+      {
+        "reference_id": "mediapipe-hands-2020",
+        "attempt": 1,
+        "providers": [
+          "crossref_search",
+          "openalex_doi",
+          "openalex_search",
+          "semantic_scholar_doi"
+        ],
+        "reverification_triggers": []
+      },
+      {
+        "reference_id": "one-euro-2012",
+        "attempt": 1,
+        "providers": [
+          "crossref_doi",
+          "crossref_search",
+          "openalex_doi",
+          "openalex_search",
+          "semantic_scholar_doi"
+        ],
+        "reverification_triggers": []
+      },
+      {
+        "reference_id": "orca-hand-2025",
+        "attempt": 1,
+        "providers": [
+          "crossref_doi",
+          "crossref_search",
+          "openalex_doi",
+          "openalex_search",
+          "semantic_scholar_doi"
+        ],
+        "reverification_triggers": [
+          "NO_AUTHORITY_CREDENTIAL"
+        ]
+      },
+      {
+        "reference_id": "mujoco-2012",
+        "attempt": 1,
+        "providers": [
+          "crossref_doi",
+          "crossref_search",
+          "openalex_doi",
+          "openalex_search",
+          "semantic_scholar_doi"
+        ],
+        "reverification_triggers": [
+          "NO_AUTHORITY_CREDENTIAL"
+        ]
+      }
+    ]
+  }
+}

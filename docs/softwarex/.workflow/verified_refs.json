@@ -1,0 +1,93 @@
+{
+  "stage": "literature-scout",
+  "read_gate": "pass",
+  "candidate_pool_count": 4,
+  "candidate_pool_done": "yes",
+  "authenticity_checked": "pass",
+  "quality_checked": "pass",
+  "verification_report_path": "C:\\Users\\q2669\\Doubao\\chats\\2026-10-06\\new-chat\\finger-motion-replay\\docs\\softwarex\\.workflow\\verification_report.json",
+  "code_trace_present": "yes",
+  "code_trace_run_id": "96e0cbb4-7c1c-4111-999c-52c91fc0c704",
+  "core_literature": [
+    {
+      "id": "mediapipe-hands-2020",
+      "title": "MediaPipe Hands: On-device Real-time Hand Tracking",
+      "first_author": "Fan Zhang",
+      "year": 2020,
+      "doi": "10.48550/arxiv.2006.10214",
+      "url": "http://arxiv.org/abs/2006.10214",
+      "container_title": "arXiv",
+      "read_status": "abstract_checked",
+      "source_quality": "B",
+      "authority_signal": "highly_cited:1810",
+      "quality_basis": "highly_cited:1810>=threshold:500",
+      "authenticity_status": "verified",
+      "title_author_match": "pass",
+      "doi_match": "pass",
+      "reverification_required": "no",
+      "reverification_triggers": []
+    },
+    {
+      "id": "one-euro-2012",
+      "title": "1 € filter: a simple speed-based low-pass filter for noisy input in interactive systems",
+      "first_author": "Géry Casiez",
+      "year": 2012,
+      "doi": "10.1145/2207676.2208639",
+      "url": "https://doi.org/10.1145/2207676.2208639",
+      "container_title": "CHI Conference on Human Factors in Computing Systems",
+      "read_status": "abstract_checked",
+      "source_quality": "A",
+      "authority_signal": "top_venue:ACM CHI Conference on Human Factors in Computing Systems; highly_cited:588; highly_cited_classic:588",
+      "quality_basis": "top_venue:ACM CHI Conference on Human Factors in Computing Systems; highly_cited:588>=threshold:500; highly_cited_classic:588>=threshold:500",
+      "authenticity_status": "verified",
+      "title_author_match": "pass",
+      "doi_match": "pass",
+      "reverification_required": "no",
+      "reverification_triggers": []
+    }
+  ],
+  "rejected_literature": [
+    {
+      "id": "orca-hand-2025",
+      "title": "ORCA: An Open-Source, Reliable, Cost-Effective, Anthropomorphic Robotic Hand for Uninterrupted Dexterous Task Learning",
+      "first_author": "Clemens C. Christoph",
+      "year": 2025,
+      "doi": "10.1109/iros60139.2025.11246681",
+      "url": "https://doi.org/10.1109/iros60139.2025.11246681",
+      "container_title": "2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+      "read_status": "fulltext_checked",
+      "source_quality": "C",
+      "authority_signal": "",
+      "quality_basis": "",
+      "authenticity_status": "verified",
+      "title_author_match": "pass",
+      "doi_match": "pass",
+      "reverification_required": "yes",
+      "reverification_triggers": [
+        "NO_AUTHORITY_CREDENTIAL"
+      ]
+    },
+    {
+      "id": "mujoco-2012",
+      "title": "MuJoCo: A physics engine for model-based control",
+      "first_author": "Emanuel Todorov",
+      "year": 2012,
+      "doi": "10.1109/iros.2012.6386109",
+      "url": "https://doi.org/10.1109/iros.2012.6386109",
+      "container_title": "2012 IEEE/RSJ International Conference on Intelligent Robots and Systems",
+      "read_status": "metadata_only",
+      "source_quality": "C",
+      "authority_signal": "",
+      "quality_basis": "",
+      "authenticity_status": "verified",
+      "title_author_match": "pass",
+      "doi_match": "pass",
+      "reverification_required": "yes",
+      "reverification_triggers": [
+        "NO_AUTHORITY_CREDENTIAL"
+      ]
+    }
+  ],
+  "ready_for_synthesis": "yes",
+  "failures": []
+}

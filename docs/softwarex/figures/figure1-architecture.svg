@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1250" viewBox="0 0 2400 1250">
+<rect width="2400" height="1250" fill="white"/>
+<g font-family="Arial, sans-serif">
+<text x="390" y="85" text-anchor="middle" font-size="40" font-weight="700" fill="#0072B2">LOCAL ACQUISITION</text>
+<text x="1175" y="85" text-anchor="middle" font-size="40" font-weight="700" fill="#0072B2">SHARED PROCESSING</text>
+<text x="2005" y="85" text-anchor="middle" font-size="40" font-weight="700" fill="#0072B2">TARGET ADAPTERS</text>
+<rect x="80" y="150" width="620" height="215" rx="22" fill="#EAF4F8" stroke="#7A9EAD" stroke-width="3"/>
+<text x="390.0" y="208" text-anchor="middle" font-size="42" font-weight="700" fill="#17242B">Browser</text>
+<text x="390.0" y="288" text-anchor="middle" font-size="32" fill="#52636C">MediaPipe Hand Landmarker</text>
+<text x="390.0" y="340" text-anchor="middle" font-size="32" fill="#52636C">21 landmarks • bundled local model</text>
+<rect x="80" y="455" width="620" height="215" rx="22" fill="#EAF4F8" stroke="#7A9EAD" stroke-width="3"/>
+<text x="390.0" y="513" text-anchor="middle" font-size="42" font-weight="700" fill="#17242B">Mobile mini-program</text>
+<text x="390.0" y="593" text-anchor="middle" font-size="32" fill="#52636C">VisionKit hand detector</text>
+<text x="390.0" y="645" text-anchor="middle" font-size="32" fill="#52636C">21 landmarks • on-device inference</text>
+<rect x="850" y="150" width="650" height="280" rx="22" fill="#F4F7F8" stroke="#7A9EAD" stroke-width="3"/>
+<text x="1175.0" y="208" text-anchor="middle" font-size="42" font-weight="700" fill="#17242B">Geometry and stabilization</text>
+<text x="1175.0" y="288" text-anchor="middle" font-size="32" fill="#52636C">Flexion = 180° − interior angle</text>
+<text x="1175.0" y="340" text-anchor="middle" font-size="32" fill="#52636C">One Euro filtering</text>
+<text x="1175.0" y="392" text-anchor="middle" font-size="32" fill="#52636C">Mobile: angle + path-curl fusion</text>
+<rect x="850" y="520" width="650" height="300" rx="22" fill="#EAF4F8" stroke="#7A9EAD" stroke-width="3"/>
+<text x="1175.0" y="578" text-anchor="middle" font-size="42" font-weight="700" fill="#17242B">Hand-frame contract</text>
+<text x="1175.0" y="657" text-anchor="middle" font-size="32" fill="#52636C">hand • source • fingers</text>
+<text x="1175.0" y="707" text-anchor="middle" font-size="32" fill="#52636C">flex: 0–100</text>
+<text x="1175.0" y="757" text-anchor="middle" font-size="32" fill="#52636C">mcp / pip / dip: degrees</text>
+<text x="1175.0" y="807" text-anchor="middle" font-size="32" fill="#52636C">optional world_landmarks</text>
+<rect x="850" y="920" width="650" height="180" rx="22" fill="#F4F7F8" stroke="#7A9EAD" stroke-width="3"/>
+<text x="1175.0" y="978" text-anchor="middle" font-size="42" font-weight="700" fill="#17242B">Three.js replay</text>
+<text x="1175.0" y="1058" text-anchor="middle" font-size="32" fill="#52636C">Landmark skeleton + parameterized fingers</text>
+<rect x="1690" y="130" width="630" height="200" rx="22" fill="#F4F7F8" stroke="#7A9EAD" stroke-width="3"/>
+<text x="2005.0" y="188" text-anchor="middle" font-size="42" font-weight="700" fill="#17242B">BLE adapter</text>
+<text x="2005.0" y="267" text-anchor="middle" font-size="32" fill="#52636C">Calibrated servo angles</text>
+<text x="2005.0" y="317" text-anchor="middle" font-size="32" fill="#52636C">Five-servo underactuated hand</text>
+<rect x="1690" y="390" width="630" height="200" rx="22" fill="#F4F7F8" stroke="#7A9EAD" stroke-width="3"/>
+<text x="2005.0" y="448" text-anchor="middle" font-size="42" font-weight="700" fill="#17242B">HTTP relay :8765</text>
+<text x="2005.0" y="527" text-anchor="middle" font-size="32" fill="#52636C">Latest frame + stale timeout</text>
+<text x="2005.0" y="577" text-anchor="middle" font-size="32" fill="#52636C">Minecraft / Create mechanism</text>
+<rect x="1690" y="650" width="630" height="200" rx="22" fill="#F4F7F8" stroke="#7A9EAD" stroke-width="3"/>
+<text x="2005.0" y="708" text-anchor="middle" font-size="42" font-weight="700" fill="#17242B">ORCA adapter :8766</text>
+<text x="2005.0" y="787" text-anchor="middle" font-size="32" fill="#52636C">Direct mapping or optional gRPC</text>
+<text x="2005.0" y="837" text-anchor="middle" font-size="32" fill="#52636C">Mock • MuJoCo • real hand</text>
+<rect x="1690" y="930" width="630" height="200" rx="22" fill="#FFF7E9" stroke="#7A9EAD" stroke-width="3"/>
+<text x="2005.0" y="988" text-anchor="middle" font-size="42" font-weight="700" fill="#17242B">Adapter-specific safeguards</text>
+<text x="2005.0" y="1067" text-anchor="middle" font-size="32" fill="#52636C">ROM clipping • rate limiting</text>
+<text x="2005.0" y="1117" text-anchor="middle" font-size="32" fill="#52636C">Tracking-loss fallback</text>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#0072B2"/></marker></defs>
+<line x1="700" y1="255" x2="850" y2="255" stroke="#0072B2" stroke-width="5" marker-end="url(#arrow)"/>
+<line x1="700" y1="560" x2="815" y2="560" stroke="#0072B2" stroke-width="5" marker-end="url(#arrow)"/>
+<line x1="815" y1="560" x2="815" y2="330" stroke="#0072B2" stroke-width="5" marker-end="url(#arrow)"/>
+<line x1="815" y1="330" x2="850" y2="330" stroke="#0072B2" stroke-width="5" marker-end="url(#arrow)"/>
+<line x1="1175" y1="430" x2="1175" y2="520" stroke="#0072B2" stroke-width="5" marker-end="url(#arrow)"/>
+<line x1="1175" y1="820" x2="1175" y2="920" stroke="#0072B2" stroke-width="5" marker-end="url(#arrow)"/>
+<line x1="1500" y1="620" x2="1595" y2="620" stroke="#0072B2" stroke-width="5" marker-end="url(#arrow)"/>
+<line x1="1595" y1="620" x2="1595" y2="230" stroke="#0072B2" stroke-width="5" marker-end="url(#arrow)"/>
+<line x1="1595" y1="230" x2="1690" y2="230" stroke="#0072B2" stroke-width="5" marker-end="url(#arrow)"/>
+<line x1="1500" y1="670" x2="1690" y2="490" stroke="#0072B2" stroke-width="5" marker-end="url(#arrow)"/>
+<line x1="1500" y1="720" x2="1690" y2="750" stroke="#0072B2" stroke-width="5" marker-end="url(#arrow)"/>
+<text x="1200" y="1210" text-anchor="middle" font-size="31" fill="#52636C">Solid arrows: per-frame hand data. Optional gRPC retargeting also consumes world_landmarks.</text>
+</g>
+</svg>

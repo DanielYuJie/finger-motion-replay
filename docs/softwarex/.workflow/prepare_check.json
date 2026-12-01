@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "stage": "prepare",
+  "needs_citation": "yes",
+  "verification_mode": "online",
+  "verification_note": "联网核验通过，A/B 级核心文献 2 条",
+  "failures": [],
+  "result": {
+    "meta_sha256": "eadbab1ea6f05b0df9b831972ff5c6cbfd15a915e6e16c32437d3f870305b195",
+    "candidates_sha256": "1f8f6acc9941da683c70775d254eb55ac86866e3e30a60bcfa7e66b7d8d383a3"
+  }
+}

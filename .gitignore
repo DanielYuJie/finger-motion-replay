@@ -49,3 +49,10 @@ Thumbs.db
 *.log
 .idea/
 .vscode/
+
+# ===== 论文/期刊稿：预览渲染与源码快照（体积大，不入库）=====
+.preview/
+docs/thesis/.preview/
+docs/softwarex/.preview/
+docs/softwarex/source-snapshot/
+docs/softwarex/__pycache__/

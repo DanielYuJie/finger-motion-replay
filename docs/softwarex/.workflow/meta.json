@@ -1,0 +1,10 @@
+{
+  "task_scope": "full_paper",
+  "paper_type": "research_article",
+  "citation_style": "apa7",
+  "needs_citation": "yes",
+  "output_target": "markdown_only",
+  "mode": "draft",
+  "min_words": 2200,
+  "max_words": 3000
+}

@@ -1,0 +1,76 @@
+{
+  "references": [
+    {
+      "id": "mediapipe-hands-2020",
+      "title": "MediaPipe Hands: On-device Real-time Hand Tracking",
+      "first_author": "Zhang",
+      "doi": "10.48550/arXiv.2006.10214",
+      "year": 2020,
+      "url": "https://arxiv.org/abs/2006.10214",
+      "container_title": "CVPR Workshop on Computer Vision for Augmented and Virtual Reality",
+      "source_type": "conference_paper",
+      "key_fragments": ["real-time on-device hand tracking", "single RGB camera"],
+      "quoted_claims": [
+        {
+          "id": "q1",
+          "quote": "We present a real-time on-device hand tracking pipeline that predicts hand skeleton from single RGB camera for AR/VR applications.",
+          "context": "abstract_or_fulltext"
+        }
+      ]
+    },
+    {
+      "id": "one-euro-2012",
+      "title": "1 € filter: a simple speed-based low-pass filter for noisy input in interactive systems",
+      "first_author": "Casiez",
+      "doi": "10.1145/2207676.2208639",
+      "year": 2012,
+      "url": "https://gery.casiez.net/1euro/",
+      "container_title": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+      "source_type": "conference_paper",
+      "key_fragments": ["speed-based low-pass filter", "noisy input in interactive systems"],
+      "quoted_claims": [
+        {
+          "id": "q1",
+          "quote": "The 1 € filter (\"one Euro filter\") is a simple algorithm to filter noisy signals for high precision and responsiveness.",
+          "context": "abstract_or_fulltext"
+        }
+      ]
+    },
+    {
+      "id": "orca-hand-2025",
+      "title": "ORCA: An Open-Source, Reliable, Cost-Effective, Anthropomorphic Robotic Hand for Uninterrupted Dexterous Task Learning",
+      "first_author": "Christoph",
+      "doi": "10.1109/IROS60139.2025.11246681",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2504.04259",
+      "container_title": "IEEE/RSJ International Conference on Intelligent Robots and Systems",
+      "source_type": "conference_paper",
+      "key_fragments": ["anthropomorphic 17-DoF tendon-driven robotic hand", "uninterrupted dexterous task learning"],
+      "quoted_claims": [
+        {
+          "id": "q1",
+          "quote": "We present the open-source ORCA hand, a reliable and anthropomorphic 17-DoF tendon-driven robotic hand with integrated tactile sensors, fully assembled in less than eight hours and built for a material cost below 2,000 CHF.",
+          "context": "abstract_or_fulltext"
+        }
+      ]
+    },
+    {
+      "id": "mujoco-2012",
+      "title": "MuJoCo: A physics engine for model-based control",
+      "first_author": "Todorov",
+      "doi": "10.1109/IROS.2012.6386109",
+      "year": 2012,
+      "url": "https://ieeexplore.ieee.org/document/6386109",
+      "container_title": "2012 IEEE/RSJ International Conference on Intelligent Robots and Systems",
+      "source_type": "conference_paper",
+      "key_fragments": ["physics engine for model-based control", "generalized coordinates"],
+      "quoted_claims": [
+        {
+          "id": "q1",
+          "quote": "We describe a new physics engine tailored to model-based control.",
+          "context": "abstract_or_fulltext"
+        }
+      ]
+    }
+  ]
+}

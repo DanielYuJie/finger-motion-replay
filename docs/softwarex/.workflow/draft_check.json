@@ -1,0 +1,35 @@
+{
+  "status": "pass",
+  "stage": "write",
+  "failures": [],
+  "warnings": [],
+  "result": {
+    "mode": "draft",
+    "citation_style": "apa7",
+    "word_count": 2372,
+    "min_words": 2200,
+    "max_words": 3000,
+    "headings": [
+      "fingermotionreplay: offline hand-motion capture and multi-target replay for robotic-hand prototyping",
+      "abstract",
+      "code metadata",
+      "motivation and significance",
+      "software description",
+      "architecture and data contract",
+      "acquisition, geometry, and stabilization",
+      "replay and target adapters",
+      "illustrative examples",
+      "minimal reproducible paths",
+      "verification evidence",
+      "physical and simulated demonstrations",
+      "impact",
+      "conclusions",
+      "acknowledgements",
+      "declaration of competing interest",
+      "references"
+    ],
+    "input_sha256": "28b5689c3f6b0bcc4e0bfaa3cf8c24ca8e6be2f24dc1dbd58e337ca3f7c6f519",
+    "meta_sha256": "eadbab1ea6f05b0df9b831972ff5c6cbfd15a915e6e16c32437d3f870305b195",
+    "verified_refs_sha256": "b5398efe463c62b66d06f9db70f692cf53af0b7a2ac51682db125320b479730a"
+  }
+}
